@@ -432,3 +432,25 @@ I've finished all three steps: the four composition notebooks are weighted, ther
     than its correlates.
   - Comparative research: gives a 21st-century account of partisan
     composition and a decomposition of polarization change.
+
+
+
+  ---
+
+  Here some feedback notes:
+
+  1. abstract:
+  - in the first sentence it claims the partisanship and polarization literature "rarely meet". I am
+  not sure if that is correct, so check and maybe weaken the wording of that claim a little.
+  Logically and in terms of function I like this opening, I am just not sure whether it holds.
+
+  2. Introduction:
+  - first sentence: same as with abstract. Be careful and try not to claim these two literatures are
+  completely distinct from each other (because in fact the top[...Truncated text #1 +35 lines...]d
+  variables using PartyFacts database and then creating/coding the partisan type variable (here then
+  of course it should be explaned in a way such that it becomes clear this was done consistently
+  across datasets)
+
+  - then in the next section (rename to "Operationalizing Polarization") I want you to describe the
+  way the polarization outcomes are (going to be) measured. Keep it simple for now (Ideological
+  extremeity: distance from center, sorting: association between LR and EU placements, perce

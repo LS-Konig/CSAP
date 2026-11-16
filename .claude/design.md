@@ -1,5 +1,5 @@
 ---
-last_modified: 2026-11-12
+last_modified: 2026-11-16
 scope: agreed empirical design, organized by the four studies (RQ1–RQ4): question, shared building blocks, per-RQ design, estimands, model building, open decisions
 ---
 
@@ -20,10 +20,10 @@ guide, not a fixed sequence.
 "Partisanship" means reporting an attachment to a party. It is compared with respondents of
 the same party who deny one.
 
-Framing (agreed 2026-11-09; the argument is written out in `index.qmd` §1–4): polarization is a
+Framing (agreed 2026-11-09; the argument is written out in `index.qmd` §Introduction and §What Partisanship Could Add to Polarization; restructured 2026-11-16 around the two-literatures opening and the partisan decomposition, P = Σ_t s_t P_t): polarization is a
 property of a distribution, so every measure implies a population. Studies define partisans by
 attachment or by vote as if interchangeable; that choice presupposes an answer to what
-attachment adds beyond the vote. Three readings of partisanship: **functional** (attachment
+attachment adds beyond the vote. Three readings of partisanship: **redundancy** (renamed from "functional" on 2026-11-16, because Shively's functional model is a heuristic account; attachment
 restates the vote), **evaluative** (standing judgment of policy and performance), **identity**
 (group identity, with an in-group and an out-group variant). The US party-vs-policy debate is
 the evaluative vs. identity contrast on one facet. Dealignment in the 21st century is an open
@@ -97,7 +97,7 @@ The quantities of interest are contrasts of marginal means, not coefficient arit
 
 ## RQ1 Who: composition, dealignment, realignment
 
-Agreed 2026-11-12. Subquestions (mirrored in `index.qmd` §Empirical Analysis):
+Agreed 2026-11-12. Subquestions (the `index.qmd` notes block was removed on 2026-11-16; RQ1 theory is in §Attachment Is Not the Vote):
 
 1. **Levels.** How electorates split into the types, pooled and by country.
 2. **Dealignment.** Whether the attached share has fallen since 2002, and where; and if so by **detachment** (explicit → denier: still voting, no tie) or **disengagement** (→ non-partisan: neither).
@@ -132,7 +132,7 @@ Agreed 2026-11-12. Subquestions (mirrored in `index.qmd` §Empirical Analysis):
 
 Inferential goals: a **pooled European type contrast** per outcome (the main result), and the
 **readings diagnostic**: the profile of type contrasts across outcomes, read against the
-functional, evaluative and identity readings, plus the tests in step 9 of the model building.
+redundancy, evaluative and identity readings, plus the tests in step 9 of the model building.
 
 ### Outcomes
 
@@ -224,7 +224,7 @@ result; the step that moves it is informative.
 Deliberately open until RQ2 results exist. What is fixed: the comparative figure comes from
 ladder steps 3–4 (contrast varying by country and party), the over-time figure from step 7.
 Context expectations (cleavage parties, party-system polarization, new-cleavage parties;
-`index.qmd` §Context) guide interpretation; with 25 countries and noisy context measures they
+`index.qmd` §Where and When Attachment Should Matter) guide interpretation; with 25 countries and noisy context measures they
 are not tested as hypotheses. Variation across countries is described, not explained.
 
 ## RQ4 So what: composition vs. polarization within types (open)
@@ -232,7 +232,7 @@ are not tested as hypotheses. Variation across countries is described, not expla
 Deliberately open until RQ1 and RQ2 results exist. What is fixed: change over time and
 differences between countries are split, on the posterior draws, into the **mix of types**
 (composition, from RQ1) and **polarization within types** (from RQ2). The composition
-trajectories map to scenarios (`index.qmd` §Composition and Change): dealignment with
+trajectories map to scenarios (`index.qmd` §From Partisans to Electorates): dealignment with
 concentration, dealignment with alienation, stabilization, realignment.
 
 ## Cross-cutting design facts
