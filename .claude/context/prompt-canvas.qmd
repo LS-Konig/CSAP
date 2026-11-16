@@ -439,18 +439,51 @@ I've finished all three steps: the four composition notebooks are weighted, ther
 
   Here some feedback notes:
 
-  1. abstract:
-  - in the first sentence it claims the partisanship and polarization literature "rarely meet". I am
-  not sure if that is correct, so check and maybe weaken the wording of that claim a little.
-  Logically and in terms of function I like this opening, I am just not sure whether it holds.
+1. abstract:
+- in the first sentence it claims the partisanship and polarization literature "rarely meet". I am not sure if that is correct, so check and maybe weaken the wording of that claim a little. Logically and in terms of function I like this opening, I am just not sure whether it holds.
 
-  2. Introduction:
-  - first sentence: same as with abstract. Be careful and try not to claim these two literatures are
-  completely distinct from each other (because in fact the top[...Truncated text #1 +35 lines...]d
-  variables using PartyFacts database and then creating/coding the partisan type variable (here then
-  of course it should be explaned in a way such that it becomes clear this was done consistently
-  across datasets)
+2. Introduction:
+- first sentence: same as with abstract. Be careful and try not to claim these two literatures are completely distinct from each other (because in fact the topic polarization and especially affective polarization and partisanship is actually intertwined)
+- regarding the first paragraph as a whole: in terms of language, don't start sentences all the time with "research on polarization", "polarization research", "partisanship research", this hinders the reading flow and feels repetetive
+- I am not sure if the way you framed it is best, I like the idea of trying to connect two literatures in the context of Europe, but I feel like it's a little too overstretched to claim these have been distinct literatures, maybe it makes more sense (only if you can verify in literature) to frame it that "affective polarization" research specifically has shifted attention to the consequences of partisan identities, measured via partisanship item asking for closeness or attachement
 
-  - then in the next section (rename to "Operationalizing Polarization") I want you to describe the
-  way the polarization outcomes are (going to be) measured. Keep it simple for now (Ideological
-  extremeity: distance from center, sorting: association between LR and EU placements, perce
+- paragraph 2 is nice, but improve its language also (analytical, clear, precise, no unnecessary words, logical, to the point) and check it connects well after the opening has been adjusted
+- in general: can you try using more high level prestiguous publications in the introduction?
+- I fell like paragraph 2 too quickly reads like a literature review
+
+- paragraph 3 on the debate in American AP studies is well done and legit, except for at the end when for my taste things are formulated too strict and definitive (e.g. "The American debate ... but cannot... The European debate could ... but ..."). Please keep in mind the analytical rigorous style of writing, being very keen on appropriate scepticism but in anyway you cannot make a claim like "The European debate could separate the two, but it concerned the vote rather than polarization" because European based reviewers might feel offended by that
+
+- the next 4th paragraph is important in that it shows I am aware this question losely has been adressed, it is everymore important that this paragraph honestly and constructively acknowledges their work and contributions while at the same time highlighting their scope, designs, limitations or whatever to better set up the "To my knowledge, ..." the contribution of this study. Add the word systematic and in Europe or in European context here.
+
+- the 5th paragraph is supposed to highlight the key feature of the design, namely the contrast between explicit and deniers. I am unsure if this is the most optimal position for this level of detail or put differently if at this point it is more helpful to only losely describe the key design at a high level (the classification of respondents based on vote/attachement item and the contrasts between types across a range of polarization outcomes) but without operationalization details (also without the eu25games2019 mention there, it does not buy anything at this place).
+
+- related to everything before, the 6th paragraph where the research questions are introduced is not optimally connected and embedded in the preceeding introduction subsections. Also, I would not name one of them the "core of the paper", as that then raises the question of why are the others here in the first place. Rather, I would try to somehow emphasize the second question by reconnecting it with the earlier summarized design, so e.g. something like "following the previously outlined strategy, analyzes the contrast between different forms of partisanship along multiple polarization outcomes, including ideological polarization, perceived party polarization and affective polarization. Also, I would like you to connect the four subquestions in prose with the overall question: What does attachement add beyond the vote (better phrased), and then argue logically in this section why these subsections are necessary conditions for meaningfully inquiring about the overall question. So optimize the story telling there. And make sure to literatlly ask the research questions as questions, use prose sentences to explain them and their context, but don't omit actual questions.
+
+- Then in the next (7th) paragraph, you can do a much better job at optimizing how the empirical foundation / data sources are used in this study. First, name and list all data sources. Then, just briefly summarize which is used for which and why, following the four RQs, so EES, CSES and ESS all ask slightly varying partisanship items with varying frequency and density, all of which are used for RQ1, depending on the availability on variables for polarization outcomes for RQ2 and RQ3, and RQ4. I am more unsure about this tbh, but somehow this needs to be optimized
+Relating to the same paragraph, I very much like that this early in the introduction you already highlight that this is a descriptive contrast, not a causal one. And again, as in some other comments of mine, be a little more scientifically sceptical here, so that "I try to bracked the contribution of attachement..." and so on. Remove the "The only quantity with a causal..." sentence, it does not add anything of value here in the Introduction. Also cite hahm et al properly when you mention their dataset.
+
+- The contributions paragraph (8th) is overall fine (except the "it turns the population of inference from a technical choice into a quantity to be estimated...", I dont understand this, so neither will a reader), but make sure it fits the rest after you revised other parts and also more generally try to frame as contribution also simply the approach of systematically comparing different theoretical accounts in their expectations with respect to the role of partisanship for polarization. And don't pinpoint that prominently here to the Lehmann and Luntovska 2026 study, its introduction.
+
+- Another point that came to my mind reading the 9th last paragraph of the Introduction: Calling this red line overall heuristic "partisan decomposition" is again misleading, as this confuses the polarization in society = group size x polarization of group part guiding the argument with the composition question of RQ4 (to what degree are changes in polarization due to changes in composition between types vs changes in polarization within type). So while I love the idea, it needs a different name (and maybe it does not need a direct name at all, maybe the intuition suffices, but you tell me).
+
+---
+Regarding Theory:
+
+- Wouldn't it make more sense to align the structure with the 4 research questions? So 2.1 is about eveything RQ1 needs: The partisanship accounts and the dealignment vs realignment debates and state of literature and the partisan types I distinguish by matching vote and attachement, closing with a tabular overview of the types (leaving leaners aside, so only explicit, denier, mismatched, non-partisan). Do not forget at this point to emphasize that I am deliberately and knowingly reducing the partisanship concept to binary (present vs absent), simplifying reality due to data availability and feasability, because there exists a lot of work about continuous and multiple partisan identites (this can be a footnote); then 2.2 will be about what forms of polarization I distinguish (without claiming to provide a complete list) and what each account predicts for the role of attachement/partisanship. But optimize that table compared to the current form: I want all conceptual polarization outcomes listed, then columns with just shortly the summary prediction for what partisanship adds. The justification should be written in prose as is currently (yet optimized), the table is just a summary overview. Crucially, this table is theoretical, so not yet mixed with how things are measured or estimated. And that the stated goal of RQ2 is to see which theoretical account is most consistent with patterns in the empirical evidence. Then RQ3 as 2.3 so basically how the partisanship effect might vary over context and time etc and then finally pointing to RQ4 and 2.4: To what degree are changes in polarization over time in Europe the result of the changing underlying partisan composition vs actual increases in polarization within each type? So basically ideally the theory section again follows the logical structure of the four research questions, and ideally the writing is structured so they really line up logically in a narrative, meaningful way.
+
+--- 
+Regarding Research Design:
+
+- I like your opening "mini" intro to that subsecetion, but I don't like "a randomized treatment..." because that is such a minor part in the empirical analysis, I don't want to prominently mention that here (consistently with my comments earlier)
+
+- regarding 3.1 Data and Partisan Types: Here I want you to a) rename it to "Data Sources", b) first introduce the data by idk how but somehow introducing first the multiple comparative datasets I collected before you c) summarize the different data sources individually (temporal and geographical scope, partisanship item in that study, N, and few words on why this dataset is included (ask me if you are unsure))
+
+- then in a newly separate subsection ("Partisan Types") describe the process of harmonizing all party related variables using PartyFacts database and then creating/coding the partisan type variable (here then of course it should be explaned in a way such that it becomes clear this was done consistently across datasets)
+
+- then in the next section (rename to "Operationalizing Polarization") I want you to describe the way the polarization outcomes are (going to be) measured. Keep it simple for now (Ideological extremeity: distance from center, sorting: association between LR and EU placements, perceived versions of that, and the affective polarization outcomes (which can further be distinguished into ingroup/outgroup components). So like table 3 currently, but more clean, focussed on the polarization outcomes, and only writing in parantheses which data sources cover which.
+
+- Then I really liked that you wrote a deliberate section on what the within-party contrast can and cannout show. Optimize the writing so its in line with changes and wishes I stated in this prompt, and make sure it fits the rest of the draft
+
+- I also genuinly like the Estimation subsection. Make sure it connects and fits the rest of the draft once you changed earlier parts. As you did, I want here to write down high level modelling choices that are more or less fixed across the study, so the contrast as difference in conditional expectations, partial pooling for time and country varying slopes for comparative and trend analysis, and incremental model building in lieu of Bayesian workflow (cite them)
+
+Try to think and reason carefully about what I have written and implement the desired changes

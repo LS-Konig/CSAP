@@ -2,12 +2,10 @@
 title: |
   What Does Partisanship Add? Party Attachment and the Many Faces of Polarization in 25 European Democracies since 2000
 abstract: |
-  Research on partisanship and research on polarization study the same European electorates but rarely meet.
-  The first asks how many citizens report an attachment to a party and what that attachment is.
-  The second measures how divided citizens are, often only among those who report an attachment.
-  Polarization in an electorate is the sum of the polarization within its partisan types, each weighted by its share, so how much the two literatures need each other depends on what an attachment adds beyond the vote.
-  European multiparty systems allow this to be studied with the vote held fixed, because voters of the same party differ in whether they report an attachment to it.
-  Combining the European Election Studies, the Comparative Study of Electoral Systems, the European Social Survey and a 2019 survey with behavioral games in 25 democracies, the paper asks who is partisan since 2000, what attachment adds to ideological, perceived and affective polarization, where and when it adds more, and how much of the change in polarization reflects change in who is partisan.
+  Research on affective polarization has placed partisan identity at the center of how citizens view and treat their political opponents, and in Europe it usually identifies partisans by asking whether respondents feel close to a party.
+  What such an attachment adds beyond the vote it often accompanies has received less attention, although the answer shapes what partisan-only measures of polarization capture and how they compare across countries and over time.
+  European multiparty systems allow the question to be studied with the vote held fixed, because voters of the same party differ in whether they report an attachment to it.
+  Drawing on the European Election Studies, the Comparative Study of Electoral Systems, the European Social Survey and a 2019 survey in 25 democracies, the paper asks who reports an attachment since 2000, how voters of the same party with and without an attachment differ in ideological, perceived party and affective polarization, where and when these differences are larger, and how much of the change in polarization reflects change in who is partisan.
 execute:
   echo: false
   warning: false
@@ -31,368 +29,371 @@ format:
 
 # Introduction {#sec-intro}
 
-Two literatures study the same European electorates without speaking to each other.
-Research on partisanship asks how many citizens report an attachment to a party, whether that share has declined, and what such an attachment is [@dalton2002parties; @thomassen2005theeuropean; @huddy2018expressive].
-Research on polarization asks how divided citizens are in their political views and in their feelings toward parties and their supporters, and it has documented substantial and varying levels of affective polarization (AP) across European democracies [@reiljan2020fear; @gidron2020american; @wagner2021affective; @boxell2024cross].
-The two meet only at one point, and there without examining it.
-Polarization research borrows its population from partisanship research, often measuring polarization among those who report an attachment, but rarely asks what that attachment is.
-Partisanship research asked what attachment means for the vote, but not what it means for polarization.
+Over the past decade, the study of affective polarization (AP) has placed partisan identity at the center of political conflict.
+Drawing on social identity theory, it treats partisanship less as a predictor of the vote than as a group membership that shapes how citizens view and treat their opponents [@iyengar2012affect; @huddy2015expressive; @iyengar2015fear; @mason2015disrespectfully; @iyengar2019origins].
+Comparative work has carried this perspective to Europe and shows that levels of AP vary widely across its democracies [@reiljan2020fear; @gidron2020american; @wagner2021affective; @reiljan2024patterns; @hahm2024divided].
+In most European surveys, partisans are identified by an item asking whether respondents feel close to a party, an instrument taken from electoral research.
+Whether such items capture a group identity is debated [@blais2001measuring; @bankert2017measuring; @elliott2024like], and European scholarship has long asked whether the attachment they record is distinct from the vote at all [@budge1976party; @thomassen2005theeuropean; @holmberg2007partisanship].
+The two lines of inquiry are connected.
+The strength of partisan identity predicts AP in several European countries [@huddy2018expressive], and AP trends differ depending on whether they are computed among partisans or across the electorate [@garzia2023affective].
+What a reported attachment contributes to polarization beyond the vote that usually comes with it has nonetheless received little direct attention.
 
-The two literatures need each other because polarization is a property of a distribution, and every distribution is defined over a population.
-Polarization in an electorate is the sum of the polarization within each group of citizens, weighted by the group's share.
-I call this the *partisan decomposition*.
-A measure computed among partisans observes only one of its terms, and therefore mixes two quantities: who the partisans are and how polarized they are.
-Measurement research counts the choice of respondents among the decisions that shape what an AP measure shows [@druckman2026measuring], and European studies make it in different ways.
-They compute AP among partisans only [@reiljan2020fear], across the whole electorate [@wagner2021affective], or with the in-party defined by the vote or by the most-liked party [@harteveld2021fragmentedfoes; @reiljan2024patterns; @garzia2025party].
-The behavioral evidence that partisans in Europe discriminate in trust and dictator games is estimated among the roughly two thirds of respondents who identify with a party [@hahm2024divided, fn. 18].
-In the United States the choice has turned out to matter little.
-Including independents barely moves measured AP [@druckman2026measuring], reweighting respondents to an alternative partisan composition removes only a small part of the rise in AP [@tyler2024testing], and most of that rise occurred within partisan groups [@mar2021partisan].
-But nearly all Americans report or lean toward a party.
-In Europe the share of citizens reporting an attachment is smaller and differs widely between regions [@reiljan2020fear], and since the early 2000s it has fallen in some countries while holding steady or rising in others [@scarrow2026party].
-Where the partisan population is small and moving, who is partisan may matter as much as how polarized partisans are.
-Several studies note this possibility [@garzia2023affective; @bergman2024affective; @lehmann2026die], but it has not been assessed for Europe.
+The answer matters for how polarization is measured.
+Polarization describes a distribution, and a distribution is defined over a population.
+A measure computed among partisans therefore depends on who the partisans are as well as on how polarized they are.
+European studies define this population in different ways, as those who report an attachment, as all respondents, or by an in-party defined through the vote or the most-liked party [@reiljan2020fear; @wagner2021affective; @harteveld2021fragmentedfoes; @garzia2025party], and measurement research counts this choice among those that shape what an AP measure shows [@druckman2026measuring].
+In the United States, the choice appears to matter little.
+Including independents barely moves measured AP [@druckman2026measuring], and changes in the partisan composition of the electorate account for only a small part of its rise [@mar2021partisan; @tyler2024testing].
+In Europe, the share of citizens who report an attachment is smaller and varies more, across regions [@reiljan2020fear] and over time, with declines in some countries and stability or growth in others since the early 2000s [@scarrow2026party].
+Where the partisan population is small and changing, who counts as partisan may affect comparisons of polarization across countries and over time.
+How much it does depends on how far partisans differ from citizens who vote for the same parties without reporting an attachment.
 
-Whether composition matters turns on a prior question: what does an attachment add, beyond the vote, to polarization?
-If an attachment merely restates a vote choice, partisans and voters are the same population under two names, and the choice between them is technical.
-If an attachment is a group identity, the polarization of partisans is a different phenomenon from the polarization of voters, and the choice decides which of the two is measured.
-This question sits at the center of two debates.
-In the United States, research on AP asks whether partisans dislike each other because of a group identity or because of the policies that identity signals [@iyengar2012affect; @webster2017ideological; @lelkes2021policy; @dias2022nature; @orr2023affective].
-There, attachment, vote and policy package coincide so closely that even manipulations of partisan strength shift perceived policy agreement [@orr2023affective].
-In Europe, an older debate asked whether party identification in multiparty systems is distinct from the vote at all [@budge1976party; @leduc1981dynamic; @thomassen2005theeuropean], and whether it is an expressive identity or an instrumental evaluation [@holmberg2007partisanship; @huddy2018expressive; @bankert2023politics].
-The American debate concerns polarization but cannot separate attachment from the vote.
-The European debate could separate the two, but it concerned the vote rather than polarization.
+This is a question about what partisanship adds beyond the vote, and it connects to a central debate in the study of AP.
+Research in the United States asks whether partisans dislike each other because of a group identity or because of the policies that identity signals [@iyengar2012affect; @webster2017ideological; @lelkes2021policy; @dias2022nature; @orr2023affective].
+In a two-party system, attachment, vote and policy package coincide so closely that they are difficult to separate, and even manipulations of partisan strength shift perceived policy agreement [@orr2023affective].
+European research on partisanship has long distinguished attachment from the vote and asked whether attachment is an expressive identity or an instrumental evaluation [@holmberg2007partisanship; @huddy2018expressive; @bankert2023politics], with much of this work focused on electoral behavior.
+Bringing the two perspectives together allows the question of party versus policy to be posed in a setting where attachment and vote can be observed apart, and for forms of polarization beyond affect.
 
-Existing evidence comes close to an answer without reaching it.
-Comparisons of identifiers with all other citizens, mostly outside Europe, find much lower AP among non-identifiers [@bergman2024affective] and a gap that narrowed over three decades [@segovia2022affective].
-Studies that enter closeness or partisan strength next to ideology find that both predict AP, with ideology often the stronger predictor [@reiljan2021ideological; @kawecki2022end].
-In these comparisons, partisans and non-partisans also differ in the parties they vote for, the platforms of those parties and the out-parties they face.
-A few studies come nearer by comparing identifiers and non-identifiers within ideological blocs [@reiljan2021ideological], by adding attachment to models of party electorates [@harteveld2021fragmentedfoes; @vanerkel2022delving], or by tracing partisans and non-partisans over time in their ideology and its consistency [@vranceanu2026voters; @schonheit2026tracing].
-To my knowledge, no study compares voters of the same party who do and do not report an attachment, and none does so across the different forms of polarization.
+Several studies have approached this question, and their designs show both what is known and what remains open.
+Outside Europe, comparisons of party identifiers with all other respondents find markedly lower AP among non-identifiers in Latin America [@bergman2024affective] and a gap that narrowed over three decades in Chile [@segovia2022affective].
+In Europe, Huddy, Bankert and Davies show with multi-item scales that the strength of partisan identity predicts AP among partisans in four countries [@huddy2018expressive], and studies of Sweden and Finland find that attachment predicts AP alongside ideology, which is often the stronger predictor [@reiljan2021ideological; @kawecki2022end].
+Other work comes closer to holding the vote fixed.
+@harteveld2021fragmentedfoes defines the in-party through the vote and adds an indicator of party identification in the Netherlands, @vanerkel2022delving examine dislike of out-party supporters within party electorates in Belgium using proxies for attachment, and two studies based on the ESS trace partisans and non-partisans over time in their ideological positions and the consistency of their attitudes [@vranceanu2026voters; @schonheit2026tracing].
+In these studies attachment enters as a predictor, a moderator or a filter on the sample, mostly in one country and for one outcome.
+To my knowledge, no study in the European context has systematically compared voters of the same party who do and do not report an attachment, across the different forms that polarization takes.
 
-European multiparty systems allow both.
-Because attachment and vote come apart, voters of the same party differ in whether they report an attachment to it.
-I call those who vote for a party but report no attachment *deniers*.
-Comparing them with the explicit partisans of the same party holds fixed the party's platform, the set of out-parties its voters face and the cues its elites send.
-Every voter also faces several out-parties at different policy distances, so that distance varies within a person.
-And in a survey of 25 democracies fielded in 2019, trust and dictator games randomize the party of the partner [@hahm2024divided], which makes the effect of a party label on behavior estimable for each type of respondent.
+This paper proposes such a comparison.
+In European multiparty systems, attachment and vote come apart, so that voters of the same party differ in whether they report an attachment to it.
+I classify respondents into partisan types by crossing their answers to the attachment and vote items.
+Explicit partisans report an attachment to the party they vote for, deniers vote for a party but report no attachment, mismatched partisans report an attachment to one party and vote for another, and non-partisans report neither.
+I then compare these types among voters of the same party across ideological, perceived party and affective polarization.
+Comparing within a party holds fixed what its voters share, such as the party's platform, the out-parties they face and the cues its elites send, so that differences between types cannot simply reflect differences in the parties they support.
 
-The partisan decomposition orders four research questions (RQs).
-The first asks who is partisan: how European electorates divide into partisan types, and how that mix has changed since 2000 (RQ1).
-The second, which is the core of the paper, asks what attachment adds: how explicit partisans and deniers of the same party differ in ideological, perceived and affective polarization, and whether the difference lies in attachment to one's own party or in rejection of the others (RQ2).
-The third asks where and when attachment adds more, across countries, parties and time (RQ3).
-The fourth puts the terms back together and asks how much of the change in polarization over time, and of the differences between countries, reflects who is partisan and how much reflects how polarized each type is (RQ4).
-Each question supplies what the next one needs.
-RQ2 compares types whose shares RQ1 describes, and the decomposition in RQ4 requires the gaps between types by country and year that RQ3 estimates.
+The overarching question is what a reported party attachment adds to polarization beyond the vote it accompanies.
+Answering it requires four steps, each building on the one before.
+The first establishes who reports an attachment at all.
+A comparison of partisan types is only as informative as the population it describes, and the size and distribution of the types determine both what is at stake for measurement and where comparisons within parties are possible.
+I therefore ask: *Who reports an attachment to a party in European electorates, and how has this changed since 2000?* (RQ1).
+The second step applies the comparison outlined above.
+It contrasts explicit partisans with deniers of the same party in ideological, perceived party and affective polarization, and reads the pattern of differences against the expectations of competing accounts of what partisanship is: *Do explicit partisans and deniers of the same party differ in polarization, in which of its forms, and which account of partisanship is most consistent with the pattern?* (RQ2).
+A European average can conceal differences between settings, and attachment may add more where parties embody social divisions or at particular moments in the electoral cycle.
+The third step therefore asks: *Where and when does attachment add more to polarization?* (RQ3).
+Finally, the question matters beyond the individual level because polarization in an electorate depends on both the mix of partisan types and the polarization within each.
+The fourth step combines the first three and asks: *How much of the change in polarization over time, and of the differences between countries, reflects change in who is partisan rather than change in how polarized each type is?* (RQ4).
 
-I answer these questions with four sources.
-The European Election Studies (EES) since 2004 provide most of the measures of polarization and serve as the backbone.
-The Comparative Study of Electoral Systems (CSES) adds a probe for respondents who lean toward a party, the European Social Survey (ESS) provides the densest series on attachment since 2002, and the 2019 survey (EU25) adds party thermometers and the behavioral games.
-The within-party comparison does not identify the effect of attachment, because attachment is not assigned at random and the vote may select respondents on the outcome.
-I therefore read several comparisons between partisan types together, each biased in a direction that its conditions imply, so that together they bracket the contribution of attachment.
-The only quantity with a causal interpretation is the effect of the partner's party label in the games.
+I draw on four comparative surveys: the European Election Studies (EES) from 2004 to 2024, the Comparative Study of Electoral Systems (CSES) from 1996 to 2024, the European Social Survey (ESS) from 2002 to 2023, and a three-wave survey fielded in 25 democracies in 2019 [@hahm2024divided].
+All four ask about party attachment, with different wording, frequency and density, and together they trace the composition of partisanship for RQ1.
+The polarization outcomes are unevenly available.
+The EES provide self-placements, party placements and party ratings across five elections and are the main source for RQ2 to RQ4.
+The CSES add a longer series of party ratings and a probe for respondents who lean toward a party, and the 2019 survey adds thermometer ratings of parties and behavioral games.
+The comparisons are descriptive.
+Attachment is not assigned at random, and the vote may itself select respondents on the outcome, for instance when deniers vote for a party because they dislike the alternatives.
+I therefore do not interpret any single comparison as the causal effect of attachment.
+Instead, I try to bracket its contribution by reading several comparisons between partisan types together, each of which is likely biased in a direction that its assumptions imply.
 
-The paper contributes to three literatures.
-For research on polarization, it turns the population of inference from a technical choice into a quantity to be estimated, and shows what that choice implies for comparisons across countries and over time.
-For research on partisanship, it answers the long-standing European question of what an attachment is by asking what it does, and it carries the American party-versus-policy debate into a setting where party and policy can be held apart.
-For comparative research, it provides a twenty-first century account of who is partisan in 25 democracies, and a decomposition of change in polarization one level below existing splits into shifts in vote shares and in sentiment [@lehmann2026die].
+The paper makes three contributions.
+First, it shows how far measured polarization, and its comparison across countries and over time, depends on who is counted as partisan, a concern that measurement research has raised but that has rarely been systematically examined for Europe.
+Second, it derives from competing accounts of partisanship, as a restatement of the vote, a standing evaluation of parties or a group identity, explicit expectations for several forms of polarization, and compares these expectations systematically against the same evidence.
+This extends the American debate over party and policy to a setting where the two can be observed apart.
+Third, it provides a comparative account of who is partisan in 25 European democracies since 2000 and of what changes in partisan composition imply for the development of polarization.
 
-@sec-theory develops the argument in the order of the decomposition, from the concept of polarization through the partisan types and three readings of what attachment is, to where it should matter and how composition and change are linked.
-@sec-design sets out the research design.
+@sec-theory develops the argument along the four research questions, and @sec-design sets out the data, the partisan types, the measures of polarization and the strategy of inference.
 The empirical sections, one for each research question, will follow.
 
 # What Partisanship Could Add to Polarization {#sec-theory}
 
-This section builds the argument in five steps.
-It first defines the forms of polarization and the population in which each is measured, which yields the partisan decomposition.
-It then distinguishes attachment from the vote and asks who is partisan (RQ1), sets out three readings of what an attachment adds (RQ2), considers where and when its contribution should vary (RQ3), and links composition to change (RQ4).
+The theory follows the four research questions.
+@sec-who discusses what a party attachment is and who reports one, and defines the partisan types.
+@sec-what distinguishes forms of polarization and derives what each account of partisanship expects attachment to add to them.
+@sec-where considers where and when that contribution should be larger, and @sec-composition links the partisan types to change in polarization across the electorate.
 
-## Polarization and the Population It Is Measured In {#sec-polarization}
+## Who Is Partisan? Attachment, Vote and Dealignment {#sec-who}
 
-Polarization takes several forms, and I group them into three families according to the object of the orientation.
-*Ideological polarization* concerns citizens' own positions on the left–right (LR) and European integration (EU) dimensions.
-It has a level, the extremity of positions relative to the center of the scale or the electorate, and a structure, the strength of the association between LR and EU positions.
-I refer to the latter as ideological sorting.
-Work on mass ideology calls it consistency or constraint [@merkley2023polarization; @schonheit2026tracing], and it differs from the alignment of partisanship with ideology that the American literature calls partisan sorting [@fiorina2008polarization].
-*Perceived party polarization* concerns how citizens see the parties.
-Its level is the spread of a respondent's placements of the parties on LR and EU, and its structure is how far the respondent's placements of the parties on the two dimensions are aligned, which I call perceived party sorting.
-*Affective polarization* concerns how citizens feel about and treat their political opponents [@iyengar2012affect; @wagner2021affective].
-Its vertical attitudinal form is the gap between ratings of one's own party and of other parties, measured by propensity-to-vote (PTV) ratings in the EES, like–dislike ratings in the CSES and thermometers in EU25.
-Its horizontal behavioral form is the gap in how many tokens respondents send to partners who support their own party or another party in trust and dictator games, which are available only in EU25 for 2019.
-Ratings of party supporters in the EES 2024 provide a horizontal attitudinal measure as a complement, since attitudes toward parties and toward their supporters need not move together [@areal2024verticalvshorizontal].
+Party attachment is a standing tie that a citizen reports when asked whether they feel close to a party.
+The vote is a single act at one election.
+In two-party systems the two rarely diverge for long, but in multiparty systems a voter can feel close to one party and vote for another, or vote for a party without feeling close to any.
+What the attachment means in these cases has been understood in three ways.
 
-The three families form an order, from a citizen's own positions, through perceptions of the parties, to feelings and behavior toward opponents.
-Along this order, orientations move from those that policy can explain to those that are increasingly about groups.
-The accounts of partisanship discussed below agree that partisans dislike their opponents more than other citizens do.
-They disagree about where an attachment acts, whether on the positions citizens hold, on how they see the parties, or on how they feel about and treat their opponents.
-A study of one family cannot tell the accounts apart, but the pattern of the attachment's contribution across the ordered families can.
+The first account holds that in multiparty systems a reported attachment largely restates the vote.
+Research in Europe and Canada found that party identification moves with the vote far more than the Michigan model expects [@budge1976party; @leduc1981dynamic; @brynin1997party], and in the Netherlands party identification has been treated as partly endogenous to the vote [@van2021dealignment].
+Shively argued early that where other guides to behavior are available, as social class was in much of Europe, expressed partisanship can become little more than the vote [@shively1979development].
+I call this the redundancy account.
+The second account holds that an attachment is a standing evaluation of a party's policies and performance, a running tally that is updated as new information arrives [@fiorina1976voting; @fiorina1981retrospective; @achen2002parental].
+@holmberg2007partisanship argues that the concept of party identification has been stretched to cover both an affective attachment and such an evaluative partisanship, and in parts of Western Europe attachments have become more attitudinal and more tied to leaders [@garzia2013changing].
+I call this the evaluative account.
+The third account holds that an attachment is a group identity [@campbell1960american; @green2004partisan].
+Measures built on social identity theory predict in-party ratings, vote and participation beyond the conventional strength item [@greene2004social; @bankert2017measuring], and @huddy2018expressive find an expressive pattern among partisans in four European countries, concluding that Europe and the United States differ in the level of partisanship rather than its nature.
+I call this the identity account.
 
-Each of these measures describes a distribution, and each distribution is defined over a population.
-If an electorate consists of partisan types $t$ with shares $s_t$, and $P_t$ denotes polarization within type $t$, then polarization in the electorate is
+The identity account has two variants, because an identity can operate through attachment to the in-group or through rejection of out-groups.
+Research on negative partisanship shows that rejecting a party is distinct from being attached to another [@rose1998negative; @medeiros2014forgotten; @mayer2017how; @samuels2018partisans], and hostility toward opponents tracks negative identity more closely than positive identity [@bankert2023politics].
+Which side dominates is contested.
+Dislike of out-parties has grown relative to liking of the in-party [@garzia2025party], yet in several European countries AP rests more on warmth toward one's own party than on hostility toward others [@lawall2026does; @kretchner2026what].
+I refer to these as the in-group and out-group variants.
+The accounts need not exclude one another, since expressive and instrumental partisanship can coexist within an electorate and even within a person [@holmberg2007partisanship; @carius-munz2020partisanship].
+
+How attachment is asked about is part of what these accounts can be tested against.
+Survey items ask whether respondents feel close to a party far more often than whether they identify with one, and closeness may capture a tie to a party seen as a distinct object rather than a party that is part of oneself [@elliott2024like].
+Items also differ in whether they ask about closeness in absolute terms or relative to the other parties, and the relative wording records more attachments [@sinnott1998party].
+Weak identifiers answer closeness items much like leaners [@blais2001measuring], and a follow-up question about the party voted for reclassifies most would-be non-partisans as partisans [@huddy2020measuring].
+A citizen who reports no attachment may thus be attached in a sense the item does not record.
+This makes differences in wording across surveys both a resource, because a pattern that recurs across wordings is unlikely to reflect one item, and a threat, because the same answer may not mean the same thing in every survey.
+
+How many citizens report an attachment has changed as well.
+The dominant account of the post-war period is one of partisan dealignment [@dalton2002parties], attributed to political events [@crewe1977partisan] or to cognitive mobilization [@dalton1984cognitive], although the decline was uneven across countries and not monotonic [@schmitt1998political; @thomassen2005theeuropean].
+For the twenty-first century the evidence is mixed.
+Closeness fell in some West European countries after the early 2000s and held steady or rose in others [@scarrow2026party], it rose in about as many countries as it fell across the CSES [@holmberg2020party], and dealignment in Germany appears to have halted for a time [@arzheimer2017another], while elsewhere the decline continued [@garzia2022partisan; @van2021dealignment; @tiberj2025parties].
+Explanations point to parties that converge or take inconsistent positions [@heath2017trends; @lupu2015party; @dassonneville2023partisan] and to generational replacement [@onnudottir2020party].
+
+Two distinctions sharpen the question of who is partisan.
+The first separates dealignment from realignment.
+Dealignment concerns how many citizens report an attachment, whereas realignment concerns which parties attachment goes to, so the two can occur together.
+Research on the new cultural cleavage documents how votes have moved toward green and radical right parties [@kriesi2008west; @hooghe2018cleavage], but whether attachment follows the vote is a separate question.
+Attachments to new parties can become as stable as those to old ones [@pannico2023time], and a single decisive vote can reshape partisan identities [@fieldhouse2018limits].
+Because partisans are distributed over parties roughly as voters are, realignment of attachment would show less in a party family's share of partisans than in the share of its voters who report an attachment to it.
+For the same reason, the attached share of an electorate can fall when votes move to parties whose voters rarely report an attachment, even if no party loses attached voters.
+The second distinction concerns the route out of partisanship.
+A citizen who loses an attachment can keep voting and become a denier, which I call detachment, or stop voting as well and become a non-partisan, which I call disengagement.
+The two routes have different implications for polarization, which @sec-composition takes up.
+
+I capture these possibilities with four partisan types, defined by crossing the attachment and vote items (@tbl-types).^[The types treat attachment as present or absent. This is a deliberate simplification. Partisanship varies in strength and can be measured with multi-item identity scales [@greene2004social; @bankert2017measuring; @huddy2018expressive], and many citizens hold attachments to more than one party [@block2026partisan]. The comparative surveys used here record a single attachment with comparable wording, which makes a binary classification the common denominator across sources. Where a probe for leaning toward a party was fielded, leaners are distinguished in robustness analyses, and respondents who report an attachment but no vote are retained for the composition analysis.]
+The central type is the denier.
+Deniers share the vote with the explicit partisans of their party but not the tie, which makes them the empirical counterpart of the distinction between attachment and vote.
+Mismatched partisans separate the two from the other side, because they share the attachment with the explicit partisans of one party and the vote with the deniers of another.
+Non-partisans, who report neither, provide the baseline.
+
+| Attachment | Vote | Partisan type | Role in the comparison |
+|---|---|---|---|
+| reports an attachment | for the same party | explicit partisan | reference group |
+| reports no attachment | for a party | denier | shares the vote but not the attachment with explicit partisans of that party |
+| reports an attachment | for a different party | mismatched partisan | separates attachment from vote |
+| reports no attachment | no vote | non-partisan | baseline for the electorate |
+
+: Partisan types from crossing attachment and vote {#tbl-types}
+
+The first research question follows directly.
+*Who reports an attachment to a party in European electorates, and how has this changed since 2000?* (RQ1)
+It asks how electorates divide into these types, whether the attached share has fallen through detachment or disengagement, and whether attachment has followed the vote toward parties of the new cleavage.
+
+## What Does Attachment Add? Forms of Polarization and Competing Expectations {#sec-what}
+
+Polarization takes several forms, and I distinguish six without claiming that the list is complete.
+They concern three objects of orientation, and for the first two I distinguish the level of polarization from its structure.
+*Ideological extremity* is how far citizens' own positions on the left–right (LR) and European integration (EU) dimensions lie from the center.
+*Ideological sorting* is how strongly their LR and EU positions are associated, which work on mass ideology calls consistency or constraint [@merkley2023polarization; @schonheit2026tracing], as distinct from the alignment of partisanship with ideology that the American literature calls partisan sorting [@fiorina2008polarization].
+*Perceived party polarization* is how far apart citizens see the parties on the two dimensions, and *perceived party sorting* is how strongly they see the parties' positions on the two dimensions as aligned.
+*Vertical affective polarization* is the gap between feelings toward one's own party and toward other parties [@iyengar2012affect; @wagner2021affective], and it can be split into warmth toward the in-party and dislike of out-parties.
+*Horizontal affective polarization* is the gap in how citizens evaluate and treat supporters of their own and other parties, which can be split into favoritism toward co-partisans and derogation of out-partisans.
+Attitudes toward parties and toward their supporters need not move together [@areal2024verticalvshorizontal].
+
+The six forms run from a citizen's own positions, through perceptions of the parties, to feelings and behavior toward opponents.
+Along this sequence, orientations move from those that policy can explain to those that are increasingly about groups.
+All three accounts allow that partisans dislike their opponents more than other citizens do, since partisans and non-partisans differ in many respects.
+They differ in what they expect once the vote is held fixed, that is, in the gap between explicit partisans and deniers of the same party.
+The redundancy account expects no gap in any form.
+The evaluative account expects the gap to be largest where policy is, in positions and in the policy content of judgments about parties, and to fade toward affect.
+The identity account expects the reverse, a small gap in positions that grows through perceptions to affect and behavior.
+A single form of polarization therefore cannot discriminate between the accounts, but the pattern of gaps across forms can.
+
+For ideological extremity, the evaluative account expects explicit partisans to hold more extreme positions than deniers of the same party, because attachment forms around positions that set a party apart.
+The identity account expects little additional extremity, but positions that cluster more tightly around the party's position, because identifiers follow their party's cues [@bisgaard2018partisan; @slothuus2021political].
+For ideological sorting, the evaluative account expects LR and EU positions to be more strongly associated among explicit partisans, because coherent citizens are the ones who attach.
+The identity account expects the adoption of the party's bundle of positions to compress variation among co-partisans, which may weaken the association within a party while strengthening it between parties.
+
+For perceived party polarization, the evaluative account expects explicit partisans to see the parties as further apart because they are better informed, so that their placements track the parties' positions.
+The identity account expects them to see the parties as further apart than they are, with the excess concentrated in placements of out-parties, and in the same way to perceive the out-parties as more aligned across the two dimensions than they are.
+Evidence for such misperception comes mainly from the United States and concerns perceptions of ordinary partisans rather than parties [@levendusky2016mis], while European work links attachment and affect to how parties are placed without comparing voters of the same party [@vegetti2014political; @ward2019partisan].
+These expectations are therefore more tentative than the others.
+
+For vertical affective polarization, both substantive accounts expect dislike of a party to rise with its policy distance, as found for the distance between parties in multiparty systems [@harteveld2021fragmentedfoes; @gidron2022dislikes] and for the distance between respondent and party [@vanerkel2022delving].
+They differ in what attachment adds to this gradient.
+Under the evaluative account attachment steepens it, so the gap between explicit partisans and deniers should largely disappear once the distance to the rated party is taken into account.
+Under the identity account attachment shifts it, so the gap should persist at equal distance, in warmth toward one's own party under the in-group variant and in dislike of the others under the out-group variant.
+Mismatched partisans offer a sharper test, because their rating of the party they are attached to against the party they vote for is a comparison within one person.
+The identity account expects the attachment party to be rated at least as highly as the vote party, the evaluative and redundancy accounts the reverse.
+For horizontal affective polarization, the identity account expects the partisanship of another citizen to matter more to explicit partisans than to deniers, through favoritism toward co-partisans or derogation of out-partisans, and it expects this gap to be comparable to the gap in feelings toward parties.
+The evaluative account expects derogation to rise with the distance of the other citizen's party, as trust games in Belgium and Britain suggest [@westwood2018tie], and a smaller gap between types.
+@tbl-predictions summarizes these expectations.
+
+| Form of polarization | Redundancy account | Evaluative account | Identity account |
+|---|---|---|---|
+| Ideological extremity | no gap | explicit partisans hold more extreme positions | little added extremity, positions closer to the party's |
+| Ideological sorting | no gap | stronger association of LR and EU positions | the party's bundle adopted, a weaker association within the party |
+| Perceived party polarization | no gap | larger spread that tracks the parties' positions | spread beyond the parties' positions, mainly for out-parties |
+| Perceived party sorting | no gap | alignment that tracks the parties' alignment | out-parties seen as more aligned than they are |
+| Vertical affective polarization | no gap | more dislike of distant parties, no gap at equal distance | a gap at equal distance, in in-party warmth (in-group variant) or out-party dislike (out-group variant) |
+| Horizontal affective polarization | no gap | derogation of supporters of distant parties, a small gap | favoritism toward co-partisans (in-group variant) or derogation of out-partisans (out-group variant) |
+
+: What each account of partisanship expects attachment to add, beyond the vote, to each form of polarization {#tbl-predictions}
+
+This framework places the American debate over party and policy [@dias2022nature; @orr2023affective] as one part of a broader comparison.
+That debate contrasts the identity and evaluative accounts for one form of polarization, in a system where attachment, vote and policy package are hard to separate.
+Comparing voters of the same party holds the party's policy signal fixed, the other forms of polarization show whether the contribution of attachment extends beyond affect, and the two variants of the identity account show whether it works through attachment to one's own side or rejection of the other.
+Because the accounts can coexist, a mixed pattern, with an evaluative signature in some forms and an identity signature in others, would not be a failed test but a result about what kind of attachment European partisanship is in which domain.
+
+The second research question asks which account is most consistent with the evidence.
+*Do explicit partisans and deniers of the same party differ in polarization, in which of its forms, and which account of partisanship is most consistent with the pattern?* (RQ2)
+
+## Where and When Does Attachment Matter More? {#sec-where}
+
+The contribution of attachment need not be the same everywhere.
+Stable supporters of the old cleavage parties in Britain and the Netherlands held hostile views of other cleavage parties [@richardson1991european], which suggests larger gaps for parties rooted in class or religion.
+Identities have also formed around the new cultural cleavage [@bornschier2021us; @zollinger2024cleavage], and attachments to green and radical right parties may therefore carry larger gaps, although this extends that work rather than restating its findings.
+The polarization of a party system has been linked to more and stronger attachments [@lupu2015party; @vegetti2014political], though the link appears weak over the long run [@onnudottir2020party], and party-system polarization has been found to shift the immigration attitudes of non-identifiers rather than those of partisans [@vranceanu2026voters].
+Institutions may matter as well, since proportional representation and coalition government have been associated with more identity-based polarization [@bernaerts2023institutional].
+A preprint comparing three countries finds that partisanship outweighs policy in candidate evaluations where cleavages align with party competition, but not in the United Kingdom [@fuller2026policy], which tentatively suggests that attachment adds most where parties stand for divisions among voters.
+
+The contribution may also vary over time.
+AP declines with the time elapsed since an election, partly through attachment [@hernandez2021affective], and reported closeness varies over the electoral cycle [@michelitch2018electoral; @singh2019elections].
+Over longer periods, attachments that become more attitudinal and more tied to leaders [@garzia2013changing] could narrow the gap between explicit partisans and deniers, whereas the consolidation of identities along the new cleavage could widen it.
+With 25 countries and imperfect measures of context, I treat these considerations as expectations that guide interpretation rather than hypotheses to be tested.
+They also matter for the last research question, which requires the gap between types by country and period.
+*Where and when does attachment add more to polarization?* (RQ3)
+
+## Composition or Change Within Types? {#sec-composition}
+
+The partisan types link the individual level to the electorate.
+If an electorate consists of types $t$ with shares $s_t$, and $P_t$ denotes polarization within type $t$, then polarization in the electorate is
 
 $$
 P = \sum_t s_t \, P_t .
 $$
 
-This partisan decomposition has three implications that structure the paper.
-A measure computed among partisans observes $P_t$ for some types and ignores the shares.
-A difference in partisan-only measures between countries or years can therefore reflect a difference in who is partisan as well as a difference in how polarized partisans are.
-And a change in $P$ over time splits into a change in the shares and a change within types, much as polarization can be expressed as the share of variance that lies between groups rather than within them [@mehlhaff2024group].
-How large the composition term is depends on how much the types differ, and so on what an attachment adds.
-
-## Attachment Is Not the Vote {#sec-types}
-
-Party attachment is a standing tie that a citizen reports when asked whether they feel close to a party.
-The vote is a single act at one election.
-In multiparty systems the two come apart, and crossing them, together with a probe for leaning where a survey fields one, yields five partisan types (@tbl-types).
-
-| Reports an attachment | Leans when probed | Reports a vote | Partisan type |
-|---|---|---|---|
-| yes | — | yes, for the same party | explicit partisan |
-| no | no (or not asked) | yes | denier |
-| no | yes, toward the party voted for | yes | leaner |
-| yes | — | yes, for a different party | mismatched partisan |
-| no | no (or not asked) | no | non-partisan |
-
-: Partisan types from crossing attachment and vote {#tbl-types}
-
-The central type is the denier, a respondent who reports voting for a party but says they feel close to none.
-Deniers are the empirical form of the distinction between attachment and vote, since they share the act with the explicit partisans of their party but not the tie.
-The other types extend the comparison.
-Leaners grade the attachment rather than treating it as present or absent, and they resemble weak partisans in how they vote and evaluate [@petrocik2009measuring].
-Mismatched partisans separate attachment from vote, because they share the attachment with the explicit partisans of one party and the vote with the deniers of another.
-Non-partisans, who report neither, provide the baseline.
-
-How attachment is asked about is part of what the types mean.
-Survey items ask whether respondents feel close to a party far more often than whether they identify with one, and closeness may capture a tie to a party seen as a distinct object rather than a party that is part of oneself [@elliott2024like].
-Items also differ in whether they ask about closeness in absolute terms, as the EES and CSES do, or relative to the other parties, as the ESS does, and the relative wording records more attachments [@sinnott1998party].
-Weak identifiers answer closeness items much like leaners [@blais2001measuring], a follow-up question that asks about the party voted for reclassifies most would-be non-partisans as partisans [@huddy2020measuring], and many citizens hold attachments to more than one party that single-party items do not record [@block2026partisan].
-A denier may thus be attached in a sense the item misses.
-This makes differences in wording across surveys both a resource, because a pattern that recurs across wordings is unlikely to reflect one item, and a threat, because the same type may not mean the same in every survey.
-
-Who belongs to each type is not fixed either.
-The dominant account of the post-war period is one of partisan dealignment [@dalton2002parties], driven by political events [@crewe1977partisan] or by cognitive mobilization [@dalton1984cognitive], although the decline was uneven across countries and not monotonic [@schmitt1998political; @thomassen2005theeuropean].
-For the twenty-first century the evidence is mixed.
-Closeness fell in some West European countries since the early 2000s and held steady or rose in others [@scarrow2026party], it rose in about as many countries as it fell across the CSES [@holmberg2020party], and dealignment in Germany halted for a time [@arzheimer2017another].
-Elsewhere the decline continued [@garzia2022partisan; @van2021dealignment; @tiberj2025parties].
-Explanations point to parties that converge or take inconsistent positions [@heath2017trends; @lupu2015party; @dassonneville2023partisan] and to the replacement of cohorts [@onnudottir2020party].
-
-Two distinctions sharpen the question of who is partisan.
-The first is between dealignment and realignment.
-Dealignment concerns how many citizens report an attachment, whereas realignment concerns which parties attachment goes to, so the two can occur together and a stable attached share is no evidence against realignment.
-Research on the new cultural cleavage shows how votes have moved toward green and radical right parties [@kriesi2008west; @hooghe2018cleavage], but whether attachment follows the vote is a separate question.
-Attachments to new parties can become as stable as those to old ones [@pannico2023time], and a single decisive vote can reshape an identity [@fieldhouse2018limits].
-Because partisans are distributed over parties roughly as voters are, realignment of attachment shows not in a party family's share of partisans but in its conversion rate, the share of its voters who report an attachment to it.
-For the same reason, the attached share in an electorate is the sum over party families of their vote shares times their conversion rates, and it can fall because votes move to parties with low conversion even when no party loses attached voters.
-The second distinction concerns the route out of partisanship.
-An explicit partisan who loses the tie can keep voting and become a denier, which I call detachment, or stop voting as well and become a non-partisan, which I call disengagement.
-The two routes imply different consequences for polarization, which @sec-change takes up.
-RQ1 therefore asks how European electorates divide into partisan types, and whether the mix has changed since 2000 through dealignment, realignment, or both.
-
-## Three Readings of What Attachment Adds {#sec-readings}
-
-What, then, could an attachment add to a vote?
-The literature offers two substantive answers, an instrumental and an expressive one [@huddy2018expressive; @bankert2023politics; @oscarsson2020researchhandbook], and an older European view implies a third, that it adds nothing.
-I refer to them as the redundancy, evaluative and identity readings.
-The quantity that separates them is the gap between explicit partisans and deniers of the same party, written $\Delta$ and estimated for each form of polarization.
-
-The **redundancy reading** holds that in multiparty systems a reported attachment largely restates the vote.
-Research in Europe and Canada found that party identification moves with the vote far more than the Michigan model expects [@budge1976party; @leduc1981dynamic; @brynin1997party], partisanship and the vote have become more independent over time [@thomassen2005theeuropean, ch. 5], and in the Netherlands party identification has been treated as partly endogenous to the vote [@van2021dealignment].
-Shively argued early that where other guides to behavior are available, as social class was in much of Europe, expressed partisanship can become little more than the vote [@shively1979development].
-If this reading holds, explicit partisans and deniers of the same party should not differ in any family of polarization.
-It is a null the paper can lose to, and the design has to be able to show it.
-
-The **evaluative reading** holds that an attachment is a standing judgment of a party's policies and performance, a running tally of past evaluations that is updated as new information arrives [@fiorina1976voting; @fiorina1981retrospective; @achen2002parental].
-Holmberg argues that the concept of party identification has been stretched to cover both an affective attachment and such an evaluative partisanship, and that the two should be measured apart [@holmberg2007partisanship].
-In parts of Western Europe attachments have become more attitudinal and more tied to leaders [@garzia2013changing], and European research on AP finds clear ideological roots of partisan dislike [@turkenburg2025ideology; @vanerkel2022delving].
-If this reading holds, the attachment adds most where policy is, in the positions citizens hold and in the policy content of their judgments of parties.
-
-The **identity reading** holds that an attachment is a group identity [@campbell1960american; @green2004partisan].
-Measures built on social identity theory predict in-party ratings, vote and participation beyond the conventional strength item [@greene2004social; @bankert2017measuring], and Huddy, Bankert and Davies find the expressive pattern among partisans in four European countries, concluding that Europe and the United States differ in the level of partisanship rather than its nature [@huddy2018expressive].
-If this reading holds, the attachment adds little to positions and most to how citizens see, feel about and treat their opponents.
-
-The identity reading has two variants, because an identity can operate through attachment to the in-group or through rejection of out-groups.
-Research on negative partisanship shows that rejecting a party is distinct from being attached to another and has its own consequences [@rose1998negative; @medeiros2014forgotten; @mayer2017how; @samuels2018partisans], and hostility toward opponents tracks negative identity more closely than positive identity [@bankert2023politics].
-Negative voting is most common among leaners and independents [@garzia2024partisanship], so a denier may reject parties without being attached to one.
-Which side dominates is contested.
-Dislike of out-parties has grown relative to liking of the in-party [@garzia2025party], and out-party dislike drives partisan intolerance [@tilley2026partisan].
-Yet in several European countries AP rests more on warmth toward one's own party than on hostility toward others [@lawall2026does; @kretchner2026what], identity measures predict in-party but not out-party ratings [@greene2004social], and in the games in-group favoritism is at least as large as out-group derogation [@hahm2024divided].
-The *in-group variant* therefore locates the attachment's contribution in warmth toward one's own party and favoritism toward its supporters, and the *out-group variant* locates it in dislike of opposing parties and derogation of their supporters.
-
-The order of the families from @sec-polarization turns these readings into predictions about the profile of $\Delta$.
-The redundancy reading predicts a flat profile at zero.
-The evaluative reading predicts that $\Delta$ is largest for ideological polarization and fades toward affective polarization.
-The identity reading predicts the reverse, a small $\Delta$ in positions that grows through perceptions to affect and behavior.
-Because both substantive readings expect partisans to be more polarized than deniers on average, the evidence lies in where the gap appears and in specific quantities within each family that the two readings predict differently.
-
-For ideological polarization, the evaluative reading expects explicit partisans to hold more extreme positions than deniers of the same party, because attachment forms around positions that set a party apart.
-The identity reading expects little extra extremity but a tighter cluster around the party's position, because identifiers follow their party's cues [@bisgaard2018partisan; @slothuus2021political].
-The quantity that discriminates is the dispersion of positions within the party rather than their level.
-For sorting, the evaluative reading expects LR and EU positions to be more strongly associated among explicit partisans, because coherent citizens are the ones who attach, while the identity reading expects adoption of the party's bundle to compress variation among co-partisans and weaken the association within the party.
-
-For perceived party polarization, the evaluative reading expects explicit partisans to see the parties as further apart because they are better informed, so their placements track the parties' actual positions.
-The identity reading expects them to see the parties as further apart than they are, with the excess concentrated in placements of out-parties, and in the same way to perceive the out-parties as more aligned across the two dimensions than they are.
-The quantity that discriminates is the excess of perceived over actual spread and alignment.
-Evidence for such false polarization comes mainly from the United States and concerns perceptions of ordinary partisans [@levendusky2016mis], while European work links attachment and affect to how parties are placed without comparing partisan types within a party [@vegetti2014political; @ward2019partisan].
-These expectations are therefore exploratory.
-
-For affective polarization, both readings expect dislike of a party to rise with its policy distance, as found for the distance between parties in multiparty systems [@harteveld2021fragmentedfoes; @gidron2022dislikes] and for the distance between respondent and party [@vanerkel2022delving].
-They differ in what attachment adds to this gradient.
-Under the evaluative reading attachment steepens it, so the gap between explicit partisans and deniers disappears once distance to the rated party is held fixed.
-Under the identity reading attachment shifts it, so the gap persists at equal distance, located in ratings of one's own party under the in-group variant and in ratings of the others under the out-group variant.
-In the games, the identity reading expects the partner's party label to matter more for explicit partisans than for deniers, through favoritism toward co-partisans or derogation of out-partisans, and expects the behavioral gap to be comparable to the attitudinal one in the same respondents.
-The evaluative reading expects derogation to rise with the partner party's distance, as trust games in Belgium and Britain suggest [@westwood2018tie], and a smaller gap between types.
-
-The other partisan types sharpen these tests.
-If attachment is graded, leaners should fall between explicit partisans and deniers.
-Mismatched partisans provide the comparison with the fewest confounders, because their rating of the party they are attached to against the party they voted for is a comparison within one person.
-The identity reading expects the attachment party to be rated at least as highly as the vote party, the evaluative and redundancy readings the reverse.
-@tbl-predictions summarizes the expectations.
-
-| Family | Redundancy reading | Evaluative reading | Identity reading | Discriminating quantity |
-|---|---|---|---|---|
-| Ideological polarization | no gap | more extreme positions and a stronger LR–EU association within the party | little extra extremity, lower dispersion and a weaker association within the party | dispersion and the sign of the association within the party |
-| Perceived party polarization | no gap | larger spread and alignment that track the parties' actual positions | spread and alignment beyond the actual positions, driven by out-party placements | excess over actual spread and alignment |
-| Affective polarization, attitudinal | no gap, mismatched partisans rate the vote party higher | gap vanishes at equal distance, mismatched partisans rate the vote party higher | gap persists at equal distance, in in-party ratings (in-group variant) or out-party ratings (out-group variant), mismatched partisans rate the attachment party at least as high | gap at equal distance, its locus and the mismatched ratings |
-| Affective polarization, behavioral | no gap | derogation rises with partner distance, small gap | larger label effect through favoritism (in-group variant) or derogation (out-group variant), comparable to the attitudinal gap | favoritism and derogation by type, distance gradient |
-
-: Expectations of the three readings for the gap between explicit partisans and deniers of the same party {#tbl-predictions}
-
-The readings need not exclude one another.
-Expressive and instrumental partisanship can coexist within an electorate and even within a person [@holmberg2007partisanship; @carius-munz2020partisanship].
-A mixed profile, with an evaluative pattern in one family and an identity pattern in another, is therefore a substantive result about which kind of attachment European partisanship is in which domain, not a failed test.
-RQ2 asks which profile the evidence fits.
-
-This framework also places the American debate over party and policy [@dias2022nature; @orr2023affective].
-That debate contrasts the identity and evaluative readings for one family, affective polarization, in a system where attachment, vote and policy package cannot be separated.
-The within-party comparison holds the party's policy signal fixed, the other families show whether the contribution of attachment extends beyond affect, and the two variants of the identity reading show whether it works through attachment to one's own side or rejection of the other.
-
-## Where and When Attachment Should Matter {#sec-context}
-
-The contribution of attachment need not be the same everywhere.
-Stable supporters of the old cleavage parties in Britain and the Netherlands held hostile views of other cleavage parties [@richardson1991european], which suggests larger gaps for parties rooted in class or religion.
-Identities have also formed around the new cultural cleavage [@bornschier2021us; @zollinger2024cleavage].
-Whether attachments to green and radical right parties carry larger gaps is my extension of that work rather than its finding.
-The polarization of a party system is linked to more and stronger attachments [@lupu2015party; @vegetti2014political], although the link appears weak over the long run [@onnudottir2020party], and party-system polarization shifts the immigration attitudes of non-identifiers rather than those of partisans [@vranceanu2026voters].
-Institutions may matter as well, since proportional representation and coalition government relate to more identity-based polarization [@bernaerts2023institutional].
-And a preprint comparing three countries finds that partisanship outweighs policy in candidate evaluations where cleavages align with party competition, but not in the United Kingdom [@fuller2026policy], which suggests that attachment adds most where parties stand for the divisions among voters.
-
-The contribution may also vary over time.
-AP declines with the time elapsed since an election, partly through attachment [@hernandez2021affective], and reported closeness itself varies over the electoral cycle [@michelitch2018electoral; @singh2019elections].
-Over longer periods, if attachments become more attitudinal and more tied to leaders [@garzia2013changing], the gap between explicit partisans and deniers may shrink, whereas the sorting of identities along the new cleavage may widen it.
-With 25 countries and noisy measures of context, I treat these as expectations that guide interpretation rather than hypotheses to be tested.
-RQ3 asks how the contribution of attachment varies across countries, parties and time, and it supplies the estimates that RQ4 needs.
-
-## From Partisans to Electorates {#sec-change}
-
-The partisan decomposition implies that a change in polarization can come from a change in who is partisan or from a change within partisan types.
-Related splits exist for other quantities.
+A change in $P$ between two periods can therefore come from a change in the shares, a change in polarization within types, or both, and the size of the first component depends on how much the types differ, which is what RQ2 estimates.
+Related decompositions exist for other quantities.
 In the United States, most of the rise in AP occurred within partisan groups rather than through their changing composition [@mar2021partisan; @tyler2024testing], although movement between partisan labels accounts for part of the rise among partisans [@holliday2026changing].
 In Europe, change in AP has been split into shifts in vote shares and shifts in sentiment toward parties [@lehmann2026die], and in Britain the decline in turnout has been split into a decline in partisanship and a change in political context [@heath2007explaining].
-RQ4 applies the same logic to partisan types.
+Polarization can also be expressed as the share of variance that lies between groups rather than within them [@mehlhaff2024group].
+RQ4 applies this logic to partisan types.
 
-Each composition trajectory from @sec-types implies a different answer, and the trajectories depend on who leaves partisanship.
+What the decomposition shows depends on who leaves partisanship.
 If those who give up an attachment are the less engaged, as found for Germany [@dassonneville2012age], dealignment concentrates partisanship among the committed.
-The share of explicit partisans then falls while $\Delta$ rises, and aggregate polarization can stay stable.
+The share of explicit partisans would then fall while the gap between types grows, and polarization across the electorate could remain stable.
 If those who leave are sophisticated citizens who no longer need a party as a guide [@dalton1984cognitive; @dalton2012apartisans], deniers should resemble explicit partisans in ideological and perceived polarization but not in affect.
-If those who leave turn away from the party system altogether, negative affect should appear among deniers and non-partisans, who have no in-party, a pattern consistent with the association between lacking an attachment and alienation from parties [@dassonneville2018indifference].
-Under stabilization, change in polarization comes from within the types.
-Under realignment, new attachments to parties of the new cleavage carry a larger $\Delta$.
-Composition may also respond to polarization, since partisan shares are higher where party systems are more polarized [@vranceanu2026voters], so the decomposition describes how polarization changes rather than what causes the change.
-RQ4 asks how much of the change in polarization over time, and of the differences between countries, reflects the mix of partisan types and how much reflects polarization within them.
+If those who leave turn away from the party system altogether, negative affect should appear among deniers and non-partisans, consistent with the association between lacking an attachment and alienation from parties [@dassonneville2018indifference].
+Under stable composition, change in polarization would come from within the types, and under realignment, new attachments to parties of the new cleavage would carry a larger gap.
+Composition may itself respond to polarization, since partisan shares tend to be higher where party systems are more polarized [@vranceanu2026voters], so the decomposition describes how polarization changes rather than what causes the change.
+*How much of the change in polarization over time, and of the differences between countries, reflects change in who is partisan rather than change in how polarized each type is?* (RQ4)
 
 # Research Design {#sec-design}
 
-The design rests on a comparison of voters of the same party, a set of partisan types that brackets the contribution of attachment, a randomized treatment that anchors one part of the inference, triangulation across sources, and one estimation framework that yields the European, comparative and dynamic quantities together.
+The design combines a comparison of partisan types among voters of the same party, a set of comparisons that together bracket the contribution of attachment, triangulation across four sources that word the attachment item differently, and one estimation framework that yields the European, comparative and dynamic quantities together.
 
-## Data and Partisan Types {#sec-data}
+## Data Sources {#sec-data}
 
-Each source contributes a different part of the inference (@tbl-coverage).
-The EES covers the period since 2004 with five waves that are nearly balanced across the 25 countries, and it provides LR and EU self-placements, placements of the parties, PTV ratings and, in 2024, ratings of party supporters.
-Because most measures of polarization come from the EES, it is also the backbone of the composition analysis, so that RQ1 describes the population that RQ2 studies.
-The CSES covers the period since 1996 with LR placements, like–dislike ratings of parties and a leaner probe in every module.
-The ESS covers 2002 to 2024 with an attachment item in every round and self-placements in most, and it validates the composition series.
-The EU25 survey, fielded in 2019 with the EES wording of the attachment item, adds party thermometers and the games.
-Party attachments and votes are coded to Party Facts identifiers in all four sources, and whether the attachment party is the party voted for is decided by one rule that counts identical parties, aliases, alliances and successor parties as the same party.
-The wording of the attachment items in each source is documented in @tbl-pid-items.
+I assembled and harmonized four comparative survey programs that cover the 25 democracies of the 2019 survey.
+They differ in period, frequency, attachment wording and the polarization outcomes they contain, and each contributes a different part of the inference.
+The wording of the attachment item in each source is documented in @tbl-pid-items.
 
-| Family | EES | CSES | ESS | EU25 (2019) |
-|---|---|---|---|---|
-| Ideological polarization (self-placement) | LR and EU, sorting where both are asked | LR, EU in some studies | LR, EU and sorting in some rounds | LR and EU, sorting |
-| Perceived party polarization (party placements) | LR and EU, sorting where both are asked | LR | — | LR and EU, sorting |
-| Affective polarization, vertical attitudinal (party ratings) | PTV in all waves | like–dislike of parties and leaders | — | thermometer (six parties) |
-| Affective polarization, horizontal | ratings of party supporters (2024, attitudinal) | — | — | dictator and trust games (behavioral) |
+The European Election Studies (EES) are post-election surveys fielded after the elections to the European Parliament in 2004, 2009, 2014, 2019 and 2024 [@ees2004data; @ees2009data; @ees2014data; @ees2019data; @ees2024data].
+They contain 126,221 respondents in the 25 countries, and 21 of the countries are covered in all five waves.
+The attachment item asks whether respondents consider themselves close to any particular party, and the 2009 wave adds a probe for leaning toward a party.
+The EES are the backbone of the study, because they are the only source that combines self-placements and party placements on both LR and EU with ratings of all parties, through propensity-to-vote (PTV) items, over two decades.
+Because most polarization outcomes come from the EES, they are also the main source for the composition analysis, so that RQ1 describes the population that RQ2 studies.
 
-: Measures of polarization by data source {#tbl-coverage}
+The Comparative Study of Electoral Systems (CSES) are national post-election studies with a common module, here the Integrated Module Dataset and the advance release of Module 6 [@csesimd2024data; @cses6data].
+They contain 174,938 respondents in 102 election studies in the 25 countries between 1996 and 2024, with uneven coverage across countries.
+The attachment item asks whether respondents usually think of themselves as close to any particular party, and every module asks those who say no whether they feel a little closer to one party than the others.
+The CSES are included because they offer the longest series of party ratings, through like–dislike scales, and the only probe for leaning that is fielded throughout.
 
-## Measuring Polarization {#sec-measures}
+The European Social Survey (ESS) is a biennial general population survey, here rounds 1 to 11 from 2002 to 2023 [@essdata].
+It contains 430,581 respondents in 222 country-rounds.
+Its attachment item asks whether there is a particular party that respondents feel closer to than all the other parties, a relative wording that records more attachments than the absolute wording of the EES and CSES [@sinnott1998party].
+The ESS contains LR self-placements, and EU attitudes in some rounds, but no placements or ratings of parties.
+It is included as the densest series on attachment, which validates the composition trends derived from the election studies.
 
-Ideological extremity is the distance of a self-placement from a center, for which I report the scale midpoint, the country mean and the median as alternatives.
-Ideological sorting is the strength of the association between LR and EU positions, measured flexibly within each country because the shape and even the sign of the association differ between countries, with its magnitude pooled across them.
-Perceived party polarization is the spread of a respondent's placements over a fixed set of parties, compared with a benchmark of the parties' actual positions, and corrected for differences in scale use with the method of Aldrich and McKelvey [@aldrich1977method] as an extension.
-Perceived party sorting is the alignment of a respondent's LR and EU placements across parties, pooled across respondents because few parties are placed by each.
-Vertical attitudinal AP is the gap between the rating of a respondent's own party and of other parties, with the relation to each rated party coded separately, so that for mismatched partisans both the attachment party and the vote party can serve as the in-party.
-PTV ratings mix affect with an assessment of a party's chances and are treated as a separate operationalization.
-Horizontal behavioral AP is the difference in tokens sent to partners who support the respondent's party, a co-national partner whose party is not shown, and partners who support another party.
-All quantities are expressed in standard-deviation units so that the families can be compared.
+The fourth source is a three-wave online survey fielded in 25 European democracies around the 2019 elections to the European Parliament [@hahm2024divided].
+It contains 55,704 respondent-waves that passed an attention check, uses the EES wording of the attachment item, and asks respondents to rate six parties on thermometers.
+It is included because it is the only source that measures horizontal affective polarization through behavior, in trust and dictator games in which the partisanship of the partner varies, alongside thermometer ratings of parties in the same respondents.
+
+## Partisan Types {#sec-types-coding}
+
+Comparing voters of the same party across four sources requires that parties are identified in the same way in each.
+I link every party-related variable, the party a respondent feels close to, the party they voted for, and the parties they place and rate, to identifiers in the Party Facts database [@doring2019party].
+Whether the attachment party is the party voted for is then decided by one rule that is applied identically in all sources.
+Two answers refer to the same party if they carry the same identifier, if one is an alternative label of the other, if one is an electoral alliance that contains the other, or if one party continued in the other through a renaming, refoundation or merger, in surveys from the year of that succession onward.
+Members of one alliance, predecessors of one successor and a breakaway and its parent count as different parties.
+The route by which each pair was matched is recorded, so that analyses can exclude the less certain routes.
+
+On this basis the partisan types of @tbl-types are coded in each source from the same decision tree.
+Respondents who report an attachment are explicit partisans if they voted for that party and mismatched partisans if they voted for another, respondents without an attachment are deniers if they voted for a party and non-partisans if they did not, and respondents who report an attachment but no vote are kept apart.
+Where a probe for leaning was fielded, respondents without an attachment who lean toward the party they voted for are coded as leaners, and elsewhere they are counted among the deniers.
+Shares are computed with socio-demographic weights only, because weights that adjust the sample to the official vote would correct away part of what the types measure.
+
+## Operationalizing Polarization {#sec-measures}
+
+@tbl-measures lists how each form of polarization from @sec-what is measured and which sources contain it.
+Extremity is the distance of a self-placement from a center, for which I report the scale midpoint and the country mean as alternatives.
+Sorting is the strength of the association between LR and EU positions, measured within countries because its shape and sign differ between them.
+Perceived party polarization and perceived party sorting apply the same quantities to a respondent's placements of a fixed set of parties, compared with a benchmark of the parties' positions.
+Vertical affective polarization compares ratings of the in-party with ratings of out-parties, with the relation to each rated party coded separately, so that for mismatched partisans both the attachment party and the vote party can serve as the in-party.
+Horizontal affective polarization compares evaluations of, and behavior toward, supporters of the in-party and of out-parties, relative to a citizen whose partisanship is not known.
+All quantities are expressed in standard-deviation units so that the forms can be compared.
+
+| Form of polarization | Measure | Sources |
+|---|---|---|
+| Ideological extremity | distance of LR and EU self-placements from the center | EES, CSES (LR), ESS, 2019 survey |
+| Ideological sorting | association between LR and EU self-placements | EES, ESS (some rounds), 2019 survey |
+| Perceived party polarization | spread of a respondent's placements of the parties on LR and EU | EES, CSES (LR), 2019 survey |
+| Perceived party sorting | alignment of a respondent's LR and EU placements across parties | EES, 2019 survey |
+| Vertical affective polarization | in-party rating minus out-party ratings, with in-party and out-party components | EES (PTV), CSES (like–dislike), 2019 survey (thermometer) |
+| Horizontal affective polarization | treatment of co-partisans minus out-partisans, with favoritism and derogation components | EES 2024 (ratings of supporters), 2019 survey (trust and dictator games) |
+
+: Measures of polarization and their sources {#tbl-measures}
 
 ## The Within-Party Contrast and What It Can Show {#sec-contrast}
 
 All comparisons are made among voters of the same party in the same country.
-This holds fixed everything that is shared within a party and country, namely the platform and the policy signal it sends, the set of out-parties its voters face, the cues its elites send and the national norms about admitting an attachment.
+This holds fixed what is shared within a party and country, namely the platform and the policy signal it sends, the set of out-parties its voters face, the cues its elites send and the national norms about admitting an attachment.
 It rules out the explanation that explicit partisans differ from deniers only because they vote for different parties.
-It does not hold fixed individual characteristics that shape both attachment and polarization, such as socialization, parental partisanship, political interest and ideological intensity.
-Conditioning on the vote can also select respondents on the outcome, since deniers may vote for a party partly because they dislike the alternatives.
+It does not hold fixed individual characteristics that may shape both attachment and polarization, such as socialization, parental partisanship, political interest and ideological intensity.
+Conditioning on the vote may also select respondents on the outcome, since deniers may vote for a party partly because they dislike the alternatives.
 And reported attachment and recalled vote both carry measurement error.
 
-No single comparison therefore identifies the contribution of attachment, and I read several together.
+For these reasons I do not treat any single comparison as identifying the contribution of attachment, and I read several together.
 The comparison between explicit partisans and deniers is a lower bound if deniers vote for their party partly out of dislike for the alternatives, which the concentration of negative voting among leaners and independents makes plausible [@garzia2024partisanship], and an upper bound if deniers are less engaged voters who vote out of habit.
-Attachments that the item does not record pull every comparison with deniers toward zero [@block2026partisan; @huddy2020measuring].
+Attachments that the item does not record would pull every comparison with deniers toward zero [@block2026partisan; @huddy2020measuring].
 The comparison between explicit partisans and non-partisans is likely an upper bound, because not voting and not being attached both tend to go with low engagement.
-Mismatched partisans separate attachment from vote, and a comparison of deniers with non-partisans on characteristics that precede the vote shows whether the vote selects deniers on the outcome.
-If the comparisons fall in the order their conditions imply, the contribution of attachment lies between them.
-If they cross, at least one condition fails, and the diagnostics show which.
+Mismatched partisans separate attachment from vote, and a comparison of deniers with non-partisans on characteristics that precede the vote indicates whether the vote selects deniers on the outcome.
+If the comparisons fall in the order their assumptions imply, the contribution of attachment plausibly lies between them.
+If they cross, at least one assumption fails, and the diagnostics help to show which.
 
-In the EU25 games the partner's party is randomized within each partisan type.
-The effect of the party label is therefore causal for each type.
-The difference in this effect between explicit partisans and deniers is not, because the types themselves are not randomized, and the label also carries inferred policy.
-Because the same respondents rate the parties on thermometers, the comparison between attitudinal and behavioral AP is made within persons.
-Partners' parties were drawn from the attachment answer, so attached respondents meet a co-partisan in about half of the rounds and deniers only by chance, which leaves few denier rounds with co-partisan partners.
-The games also cover only one election year.
-
-The threats to inference differ across the families, and I fix four rules for reading the results in advance.
-First, because conditioning on the vote plausibly pulls the gap in AP toward zero, a positive gap is conservative and a null is weak evidence.
-Second, gaps in ideological polarization are read as associations net of party choice, because extreme or coherent citizens may attach because a party fits them, and attachment and issue positions influence each other [@neundorf2018micro].
+The threats to inference differ across forms of polarization, and I fix four rules for reading the results in advance.
+First, because conditioning on the vote plausibly pulls the gap in affective polarization toward zero, a positive gap is conservative and a null is weak evidence.
+Second, gaps in ideological polarization are read as associations net of party choice, because citizens with extreme or coherent views may attach because a party fits them, and attachment and issue positions influence each other [@neundorf2018micro].
 Selection on proximity would make deniers look less extreme at centrist parties and more extreme at parties on the flanks, which a comparison by party position can detect.
-Third, the perception analyses are exploratory, because attachment goes with sophistication, which may make perceptions more accurate rather than more biased, and benchmarks and corrections for scale use narrow this confound without removing it.
-Fourth, holding policy distance fixed in the AP analyses yields a controlled direct effect, because distance is partly a consequence of attachment.
+Third, the analyses of perceived polarization are exploratory, because attachment goes with political sophistication, which may make perceptions more accurate rather than more biased.
+Benchmarks and corrections for scale use narrow this confound without removing it.
+Fourth, taking policy distance into account in the analyses of affective polarization yields a controlled direct effect, because distance is partly a consequence of attachment.
 
-Triangulation across sources addresses measurement but not confounding that all sources share.
-The wording of the attachment item differs across sources and, in the EES, across waves, and leaners can be separated only where a probe was fielded, in the CSES and the EES 2009.
-Elsewhere they are counted among deniers if they voted and among non-partisans if they did not, so a denier in the ESS or EU25 is not the same category as a probed denier in the CSES.
+Triangulation across sources addresses measurement, but not confounding that all sources share.
+The wording of the attachment item differs across sources and, in the EES, across waves, and leaners can be separated only where a probe was fielded.
+A denier in the ESS or the 2019 survey is therefore not the same category as a probed denier in the CSES.
 Reported closeness and AP vary with the time since an election [@michelitch2018electoral; @hernandez2021affective], so the timing of each survey enters the models.
+In the 2019 games the partner's party is randomized, but the partisan types are not, so differences between types in the games are as descriptive as the other comparisons, and they rest on one election year and few rounds in which deniers met a co-partisan.
 A pattern that recurs across sources and wordings is unlikely to stem from one item, but it can still be biased in the same direction everywhere.
 
 ## Estimation {#sec-estimation}
 
-The quantities of interest are contrasts of marginal means.
+The quantities of interest are differences in conditional expectations, averaged over parties.
 For an outcome $Y$, the gap between explicit partisans and deniers is
 
 $$
 \Delta = \sum_{p} w_p \left[ E(Y \mid \text{explicit}, p) - E(Y \mid \text{denier}, p) \right],
 $$
 
-where $p$ indexes the parties for which both types are observed and $w_p$ are common party weights.
-For AP, the gap between ratings of co-partisan and out-partisan targets for type $t$ is $AP_t = E(Y \mid \text{co}, t) - E(Y \mid \text{out}, t)$.
-In the games it splits into in-group favoritism, $E(Y \mid \text{co}, t) - E(Y \mid \text{control}, t)$, and out-group derogation, $E(Y \mid \text{control}, t) - E(Y \mid \text{out}, t)$.
+where $p$ indexes the parties for which both types are observed and $w_p$ are party weights common to both types.
+For affective polarization, the gap between ratings of in-party and out-party targets for type $t$ is $AP_t = E(Y \mid \text{in}, t) - E(Y \mid \text{out}, t)$.
+Relative to a target whose partisanship is not shown, it splits into in-group favoritism, $E(Y \mid \text{in}, t) - E(Y \mid \text{control}, t)$, and out-group derogation, $E(Y \mid \text{control}, t) - E(Y \mid \text{out}, t)$.
 Quantities that describe a group, such as dispersion or alignment, are computed on each type's predicted distribution under the same party weights, so that a difference between types cannot reflect a difference in the parties they vote for.
 
-The estimates come from Bayesian multilevel models in which respondents are nested in parties, countries and surveys, with time entering as a trend.
-Partial pooling yields, within one framework, the pooled European gap, its variation across countries and parties, and its change over time.
-The models are built up step by step, and the same quantity is computed at every step, so that a change in the estimate shows which part of the model drives it.
-The decomposition of change into the mix of types and change within types is computed on the posterior draws, which carries the uncertainty of both terms into the result.
+The estimates come from Bayesian multilevel models in which respondents are nested in parties, countries and surveys.
+Partial pooling allows the gap between types to vary across countries and parties and over time, with time entering as a trend, so that the pooled European gap (RQ2), its variation across settings (RQ3) and its change (RQ4) come from one framework.
+The models are built incrementally following the Bayesian workflow [@gelman2026bayesian], starting from the likelihood for each outcome and adding the party, country, source and time structure step by step, with predictive checks at each step.
+The same quantity is computed at every step, so that a change in the estimate shows which part of the model drives it.
+The models are fitted with brms and Stan [@burkner2017brms; @rstan].
+The decomposition of change into composition and change within types is computed on the posterior draws, which carries the uncertainty of both components into the result.
 The posterior reflects sampling and the assumptions of pooling, but not selection, and where a type is rare in a country this shows as wider uncertainty.
-
-The four empirical sections that follow will report the partisan composition of European electorates (RQ1), the profile of $\Delta$ across the families of polarization (RQ2), its variation across countries, parties and time (RQ3), and the decomposition of change in polarization into composition and change within types (RQ4).
 
 # Appendix {#sec-appendix}
 
@@ -401,7 +402,7 @@ The four empirical sections that follow will report the partisan composition of 
 | EES 2004–2024 | "Do you consider yourself to be close to any particular party? If so, which party do you feel close to?" (2014: "political party"). One question, with the "no" answer in the party list | "No, I do not feel close to any party" (2004: "no") | 2009 only: "Do you feel yourself a little closer to one of the political parties than others?" followed by "Which party is that?" | "Very close to this party, fairly close, or merely a sympathiser?" (2004–2019, none in 2024) |
 | CSES M1–6 | "Do you usually think of yourself as close to any particular party?" (M1–2: "political party"). Separate yes/no filter | No (code 0) | All modules, asked of everyone not saying yes: "Do you feel yourself a little closer to one of the political parties than the others?" | "Very close, somewhat close, or not very close?", asked of close *and* leaning respondents |
 | ESS R1–11 | "Is there a particular political party you feel closer to than all the other parties?" Yes/no filter, then "Which one?" | No (code 2) | None, the root item is itself relative ("closer than all the other parties") | "Very close, quite close, not close, not at all close" (all rounds), party membership in R1–5 only |
-| EU25 2019 | EES wording: "Do you consider yourself to be close to any particular political party? If so, which party do you feel close to?" Translations vary: the Italian item is relative ("più vicino rispetto agli altri"), the Danish and Greek items ask about sharing a party's *views* | "No, I do not feel close to any political party" (in the party list, beside "Other") | None | EES strength item, wave 1 only |
+| 2019 survey | EES wording: "Do you consider yourself to be close to any particular political party? If so, which party do you feel close to?" Translations vary: the Italian item is relative ("più vicino rispetto agli altri"), the Danish and Greek items ask about sharing a party's *views* | "No, I do not feel close to any political party" (in the party list, beside "Other") | None | EES strength item, wave 1 only |
 
 : Partisanship items by data source {#tbl-pid-items}
 
