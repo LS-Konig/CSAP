@@ -79,7 +79,7 @@ quarto render presentation_hms.qmd      # RevealJS deck (HMS, German)
 |------|-----------|---------------|
 | `.claude/design.md` | the task concerns any of the four studies (RQ1–RQ4), the partisan types and their contrasts, sources, outcomes, the limits of the contrast, estimands, model building, or `index.qmd`'s draft | 2026-11-16 |
 | `.claude/data.md` | editing any `code/` notebook, joining sources, matching parties, or reasoning about coverage, item codings or variable names | 2026-11-12 |
-| `.claude/workflow.md` | adding files or notebooks (naming scheme), rendering, committing data, or working with the literature submodule and its summaries (repo layout, pipeline order, Quarto quirks, LFS, summary workflow) | 2026-11-12 |
+| `.claude/workflow.md` | adding files or notebooks (naming scheme), rendering, committing data, or working with the literature submodule, its books/volumes, summaries or lit tools (repo layout, pipeline order, Quarto quirks, LFS, bib↔pdf/md conventions, summary workflow, `lit_status`/`lit_index`/`lit_search`) | 2026-11-26 |
 | `argument.qmd` (root) | the task concerns the logic of the argument; Tristan's ledger of premises ⇒ conclusions. Add a step only once it is agreed, never as a draft | 2026-11-12 |
 
 ## Maintaining this system

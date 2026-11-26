@@ -1,6 +1,6 @@
 ---
-last_modified: 2026-11-12
-scope: repo layout, notebook pipeline, Quarto quirks, Git LFS, literature submodule and summaries
+last_modified: 2026-11-26
+scope: repo layout, notebook pipeline, Quarto quirks, Git LFS, literature submodule, books and volumes, summaries, lit tools
 ---
 
 # Workflow
@@ -74,6 +74,42 @@ render commands. `QUARTO_R` must be set first.
 plain git, with no LFS. After cloning, run `git submodule update --init`. Push new PDFs in batches of
 ≤100 MB.
 
+### Books and edited volumes
+
+The bib entry decides the kind of a book; file names only have to follow it. `lit_status` enforces these rules.
+
+| Kind | `references.bib` | `pdf/` | `md/` | Summary |
+|---|---|---|---|---|
+| Edited volume | `@book{vol, editor = …}` (no `author`) plus one `@incollection{ch, …, crossref = {vol}}` per chapter | `pdf/<vol>/NN_<ch>.pdf` | `md/<vol>/NN_<ch>/NN_<ch>.md` | `<vol>.md` with `## Chapters`, one `### <ch> — …` block per chapter |
+| Monograph | `@book{key, author = …}`. Chapter `@incollection` entries are optional, only for chapters you cite; if present they carry `crossref = {key}` | `pdf/<key>/NN_<label>.pdf` (any short label) | mirrors `pdf/` | `<key>.md`; `### NN_<label>` chapter blocks optional |
+| A chapter of a volume we don't hold | `@incollection`, no `crossref` | `pdf/<ch>.pdf` | `md/<ch>/<ch>.md` | `<ch>.md` |
+
+- Folder names are `@book` keys. Front and back matter is `00_…` or `99_…`; names like `NN_appendix`,
+  `NN_references`, `NN_endmatter` or `NN_index` are also recognized as matter.
+- Chapter entries keep their full `booktitle`, `editor`, `publisher` and `pages`. They do not rely on
+  `crossref` inheritance: `crossref` is the machine-readable link to the volume. Pandoc/citeproc, which
+  Quarto uses, does not add the parent to the reference list. If the paper is ever built with
+  BibTeX/biblatex, set `mincrossrefs` high (biblatex) or `-min-crossrefs=999` (BibTeX); otherwise the
+  volume is listed once two of its chapters are cited.
+- Chapter metadata comes from Crossref by DOI. OUP chapter DOIs are the book DOI with `.001.` replaced by
+  `.003.NNNN`; Elgar chapter DOIs are `<book DOI>.000NN`.
+
+### Literature tools
+
+`literature/tools/` holds the scripts. They run in WSL; R is not involved. `literature/tools/README.md`
+is the standalone overview: pipeline order, environment setup, models, file roles.
+
+- `lit_status.py` (stdlib) computes the status of every bib entry, PDF, md part and summary, and writes
+  `overview_generated.md` and `status.csv`. `--export-pending DIR [--zip]` copies every PDF without md
+  for the cluster, keeping `<book>/<part>` and writing a manifest.
+- `lit_index.py --collection fulltext|summaries` embeds md chunks or summary sections with BGE-M3 into
+  `~/csap-lit-index/` (WSL ext4, never committed). It is incremental and resumable; a full rebuild is
+  `run_overnight.sh` (about 45 min for the fulltext).
+- `lit_search "<query>" --scope summaries|fulltext|both --top 10` runs hybrid search plus a reranker.
+  From PowerShell: `wsl -e /home/tris/.local/bin/lit_search "<query>" --scope summaries`. Fulltext hits
+  are pointers only (citekey, heading path, line range), never text.
+- `check_summaries.py [keys]` checks summary structure and quotes.
+
 ### Literature summaries
 
 `literature/summaries/` is the retrieval layer: one working-notes summary per `md/` entry, named
@@ -81,25 +117,35 @@ by citekey. Start with `INDEX.md`, a routing table grouped by theme with a hook 
 and `THEMES.md`, which maps each topic tag to its entries. Every summary has YAML (`role_in_csap`,
 `topics`, `fulltext`) and nine fixed `## ` sections: Gist · Role in CSAP · Data · Design ·
 Measures · Findings · Limits · Where to look · Quotable. Edited volumes add `## Chapters`, with one
-`###` block per chapter citekey. Search breadth-first: INDEX/THEMES → summary → the full text, only
-at the lines that "Where to look" names.
+`###` block per chapter citekey.
+
+Search breadth-first:
+
+1. `INDEX.md` / `THEMES.md`.
+2. `lit_search "<query>" --scope summaries`, for anything the routing tables don't surface.
+3. One summary.
+4. The full text, but only after asking Tristan, and only at the lines that the summary's "Where to look" names or that a
+   `lit_search --scope fulltext` pointer returns.
 
 When new `md/` conversions arrive:
 
-1. **Find the gaps.** List the `md/` folders that have no `summaries/<citekey>.md`, and check each
-   citekey against `references.bib`.
+0. **Status and index.** Run `lit_status.py` and read the counts and the Checks section of
+   `overview_generated.md`. Fix book folders, chapter keys and `crossref` links first (see "Books and
+   edited volumes"). Then run `lit_index.py --collection fulltext` for the new md.
+1. **Find the gaps.** Take the `md, no summary` rows from `status.csv`.
 2. **Draft with subagents.** Use `general-purpose` agents with `model: haiku` for articles and
    chapters, 3–5 papers each (≤ ~300 KB of text). Use `model: sonnet` for books, edited volumes and
    files ≥ 300 KB, one per book; split large handbooks by chapter range into part files and merge
-   them. Each prompt carries a condensed project brief, the rule that no claim is settled, the
+   them. Long monographs may get optional `### NN_<label>` chapter blocks. Each prompt carries a condensed project brief, the rule that no claim is settled, the
    template, `reiljan2020fear.md` as the exemplar, and the procedure. Agents read the full text,
    take metadata from the bib and flag mismatches, take line ranges from `grep -n '^#'`, and grep
    every quote back out of the source. Each agent returns `citekey | type | hook | tags | flags`.
 3. **Route.** Regenerate `INDEX.md` and `THEMES.md` from the summaries' YAML and the agents'
    hooks. Do not re-read the full texts.
-4. **Check by script.** Every summary has the nine sections and a citekey that matches its file
-   name. Each `fulltext:` path exists, and each Quotable quote is found verbatim in its source.
-   Report the agents' flags to Tristan.
+4. **Check by script.** Run `check_summaries.py`: every summary has the nine sections and a citekey
+   that matches its file name, each `fulltext:` path exists, and each Quotable quote is found
+   verbatim in its source. Report the agents' flags to Tristan.
+5. **Index.** Run `lit_index.py --collection summaries`, then `lit_status.py` again.
 
 ## Git LFS
 
