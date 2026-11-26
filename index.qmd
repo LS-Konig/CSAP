@@ -1,6 +1,6 @@
 ---
 title: |
-  What Does Partisanship Add? Party Attachment and the Many Faces of Polarization in 25 European Democracies since 2000
+  The Nature of Partisanship and Polarization in 21st Century Europe
 abstract: |
   Research on affective polarization has placed partisan identity at the center of how citizens view and treat their political opponents, and in Europe it usually identifies partisans by asking whether respondents feel close to a party.
   What such an attachment adds beyond the vote it often accompanies has received less attention, although the answer shapes what partisan-only measures of polarization capture and how they compare across countries and over time.

@@ -487,3 +487,106 @@ Regarding Research Design:
 - I also genuinly like the Estimation subsection. Make sure it connects and fits the rest of the draft once you changed earlier parts. As you did, I want here to write down high level modelling choices that are more or less fixed across the study, so the contrast as difference in conditional expectations, partial pooling for time and country varying slopes for comparative and trend analysis, and incremental model building in lieu of Bayesian workflow (cite them)
 
 Try to think and reason carefully about what I have written and implement the desired changes
+
+---
+
+Your supervisor and you are probably both right. The X → Y is
+  clear to you because you know the design. A reader meets
+  something else in the first pages:
+
+  Why the DV doesn't come across
+
+  1. The opening is about measurement. The text starts from
+     "polarization implies a population" and "partisan-only
+     measures mix composition and polarization" (A1–A3). That tells
+     the reader this is a paper about how to measure polarization.
+     Partisanship then looks like a sampling frame, not a cause.
+  2. X is not "partisanship" in the usual sense. Your X is
+     attachment with the vote held fixed. That's sharper and more
+     interesting than "partisanship". But a reader hears
+     "partisanship → polarization" and expects partisans compared
+     with non-partisans, and nothing tells them the counterfactual
+     is different.
+  3. Y is six things plus a pattern. The six facets, two of them
+     about perceptions, and the RQ2 estimand being "the profile of
+     Δ across facets" all make Y look like it's moving. The profile
+     is your strategy for telling the readings apart. It isn't the
+     dependent variable, but the current text presents it as if it
+     were.
+  4. Four RQs (who/what/where/so what) read like a book outline,
+     and a reader can't tell which one is the paper.
+
+  Should the measurement framing go? I'd say demote it rather than
+  delete it. Turn it into the payoff. If attachment adds nothing
+  beyond the vote, the field's habit of studying only partisans is
+  harmless. If it adds a lot, cross-national and over-time AP
+  comparisons mix up who is partisan with how polarized partisans
+  are. That makes a strong "so what" in the conclusion, or one
+  paragraph in the intro, but it shouldn't be the first page.
+
+  Three candidate hooks
+
+  A. The concrete contrast (my favorite as a first paragraph).
+
+  ▎ Two voters cast their ballot for the same party. One says they
+  ▎ feel close to it; the other says they do not. Do they dislike
+  ▎ the other parties equally?
+
+  That gives X and Y in two sentences. Then: the standard account
+  of affective polarization comes from US work on social identity,
+  where being a partisan and voting for the party can't be
+  separated. In Europe they can, and that lets you ask whether the
+  identity, rather than the choice, does the polarizing. That's
+  your A4 used as a selling point rather than a methods note.
+
+  B. The macro puzzle.
+
+  ▎ Identity-based accounts say animosity grows out of partisan
+  ▎ attachment. Yet many European electorates are said to be
+  ▎ dealigning, while affective polarization there is reported to
+  ▎ match or exceed US levels. Where does the animosity come from
+  ▎ if the identifiers are disappearing?
+
+  This is the classic two-trends puzzle, and it gives RQ1 (who is
+  still attached) and RQ4 (composition vs. within-type change) a
+  natural home. One caveat: your design treats dealignment as an
+  open question, and the European AP trend literature is mixed. So
+  present it as a puzzle the literature poses, not as fact. If your
+  RQ1 then finds no dealignment, the puzzle gets a different
+  answer, but it still works as a hook.
+
+  C. The US debate exported.
+
+  ▎ Is affective polarization about parties or about policy?
+
+  The US debate is stuck because party and policy travel together.
+  European multiparty systems separate attachment from the vote,
+  and they give each voter several out-parties at different policy
+  distances. Your three readings (redundancy, evaluative, identity)
+  become the competing answers. This hook speaks most directly to
+  the AP literature, which is the audience at APSR.
+
+  My recommendation
+
+  - One headline Y: affective polarization. It's what readers care
+    about, and only the games give you a causal quantity. Ideology,
+    sorting and perception then become a mechanism test (does
+    attachment work through views or through group identity?), not
+    co-equal DVs.
+  - Open with A, hold the paper together with C. Keep B (and with
+    it RQ1/RQ4) for the setup and the payoff, or consider whether
+    it's a second paper. "Who is partisan in Europe, and what does
+    that do to comparisons of polarization?" is a self-contained
+    composition/measurement paper. Splitting would let each paper
+    have one puzzle, which is exactly what the feedback asked for.
+  - One sentence that answers your supervisor directly: "The
+    dependent variable is affective polarization; the explanatory
+    variable is partisan attachment, net of the vote it usually
+    comes with."
+
+  If you tell me which hook you're drawn to, or whether splitting
+  off RQ1/RQ4 is on the table at all, I can sketch the first two
+  paragraphs and the RQ statement around it.
+
+
+positions, perceptions, affect 
