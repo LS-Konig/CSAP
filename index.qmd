@@ -1,11 +1,25 @@
 ---
 title: |
-  The Nature of Partisanship and Polarization in 21st Century Europe
+  Same Vote, Different Feelings? Partisan Attachment and Affective Polarization in Europe
 abstract: |
-  Research on affective polarization has placed partisan identity at the center of how citizens view and treat their political opponents, and in Europe it usually identifies partisans by asking whether respondents feel close to a party.
-  What such an attachment adds beyond the vote it often accompanies has received less attention, although the answer shapes what partisan-only measures of polarization capture and how they compare across countries and over time.
-  European multiparty systems allow the question to be studied with the vote held fixed, because voters of the same party differ in whether they report an attachment to it.
-  Drawing on the European Election Studies, the Comparative Study of Electoral Systems, the European Social Survey and a 2019 survey in 25 democracies, the paper asks who reports an attachment since 2000, how voters of the same party with and without an attachment differ in ideological, perceived party and affective polarization, where and when these differences are larger, and how much of the change in polarization reflects change in who is partisan.
+  Two voters cast their ballot for the same party.
+  One says they feel close to it.
+  The other says they do not.
+  Do they dislike the other parties equally?
+  Identity-based accounts of affective polarization trace animosity to partisan attachment.
+  In the United States, where identifying with a party and voting for it rarely come apart, that claim is hard to separate from the simpler one that people dislike the parties they vote against, and the debate over whether affective polarization is about parties or about policy has stalled for the same reason.
+  European multiparty systems offer leverage: voters of the same party differ in whether they report an attachment, some are attached to one party but vote for another, and every voter faces several out-parties at different policy distances.
+
+  This paper asks what partisan attachment adds to affective polarization beyond the vote it usually comes with.
+  The core contrast compares attached and unattached voters of the same party in the same country.
+  Voters attached to one party but voting for another separate attachment from vote within a single respondent.
+  Affective polarization is measured attitudinally, with like–dislike, thermometer and propensity-to-vote ratings from the European Election Studies (2004–2024) and the CSES, and behaviorally, with trust and dictator games fielded in 25 democracies in 2019, in which the partner's party was randomized against a no-party control.
+  The games separate in-group favoritism from out-group derogation.
+  Distance to the target party separates animosity that follows policy disagreement from animosity that follows the party label.
+  Bayesian multilevel models pool the contrast across parties, countries and studies.
+
+  If attachment adds little beyond the vote, measuring polarization among partisans alone is harmless.
+  If it adds much, comparisons of affective polarization across countries and over time partly reflect who is partisan rather than how polarized partisans are.
 execute:
   echo: false
   warning: false
