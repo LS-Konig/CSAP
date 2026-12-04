@@ -219,7 +219,7 @@ The identity account expects them to see the parties as further apart than they 
 Evidence for such misperception comes mainly from the United States and concerns perceptions of ordinary partisans rather than parties [@levendusky2016mis], while European work links attachment and affect to how parties are placed without comparing voters of the same party [@vegetti2014political; @ward2019partisan].
 These expectations are therefore more tentative than the others.
 
-For vertical affective polarization, both substantive accounts expect dislike of a party to rise with its policy distance, as found for the distance between parties in multiparty systems [@harteveld2021fragmentedfoes; @gidron2022dislikes] and for the distance between respondent and party [@vanerkel2022delving].
+For vertical affective polarization, both substantive accounts expect dislike of a party to rise with its policy distance, as found for the distance between parties in multiparty systems [@harteveld2021fragmentedfoes; @gidron2023dislikes] and for the distance between respondent and party [@vanerkel2022delving].
 They differ in what attachment adds to this gradient.
 Under the evaluative account attachment steepens it, so the gap between explicit partisans and deniers should largely disappear once the distance to the rated party is taken into account.
 Under the identity account attachment shifts it, so the gap should persist at equal distance, in warmth toward one's own party under the in-group variant and in dislike of the others under the out-group variant.
