@@ -590,3 +590,204 @@ Your supervisor and you are probably both right. The X → Y is
 
 
 positions, perceptions, affect 
+
+---
+
+Your clarifications fix most of what bothered me. Lelkes as the point of departure, facets as "things that can reasonably
+  be called polarization" rather than separate entities, and the measurement argument as relevance rather than the topic:
+  together these give a coherent paper. Here is what I'd say now.
+
+  What ties it together
+
+  You have one quantity: the attachment gap in a given facet, with the vote held fixed. It answers both of the questions
+  that made the workshop unsure whether this is a substantive or a measurement paper:
+
+  - Substantively, its size and where it shows up speak to the identity-versus-ideology debate.
+  - Comparatively, its size, together with the partisan shares, tells you where and for which facet restricting the sample
+    to partisans changes the conclusions.
+
+  If the intro says so in one sentence, the paper stops looking like two papers. "Lelkes (2016) asked how the forms of mass
+  polarization move. I ask how much partisan attachment contributes to each, and what that implies for comparing
+  polarization across Europe." That also answers the supervisor's question about the dependent variable. The outcome is
+  What ties it together
+
+  You have one quantity: the attachment gap in a given facet, with the vote held fixed. It answers both of the questions that made the workshop unsure whether this is a substantive or a measurement
+  paper:
+
+  - Substantively, its size and where it shows up speak to the identity-versus-ideology debate.
+  - Comparatively, its size, together with the partisan shares, tells you where and for which facet restricting the sample to partisans changes the conclusions.
+
+  If the intro says so in one sentence, the paper stops looking like two papers. "Lelkes (2016) asked how the forms of mass polarization move. I ask how much partisan attachment contributes to each,
+  and what that implies for comparing polarization across Europe." That also answers the supervisor's question about the dependent variable. The outcome is polarization in its several forms, and
+
+  1. The decomposition needs a different estimand from the within-party gap. I think this is the most important point.
+  - The within-party Δ holds the party mix fixed by design. That is what makes it informative for the identity-versus-ideology debate.
+  - The decomposition, and the question of when the partisan restriction does harm, needs the types' polarization at their actual party mix. Explicit partisans and the rest also differ because they
+    vote for different parties.
+  - So you need two estimands from the same model: Δ standardized to a common party mix for the debate, and unstandardized type means for the decomposition.The current set-up runs them together.
+  - Also, the restriction drops deniers and non-partisans together. The quantity that matters for Garzia's concern is explicit partisans against everyone else, not explicit partisans against
+    deniers.
+
+  2. For AP, "partisans only versus everyone" is not only a question of who is in the sample. Non-partisans have no in-party. An electorate-wide AP measure (Wagner's spread, say) is a different
+
+  1. The decomposition needs a different estimand from the within-party gap. I think this is the most important point.
+  - The within-party Δ holds the party mix fixed by design. That is what makes it informative for the identity-versus-ideology debate.
+  - The decomposition, and the question of when the partisan restriction does harm, needs the types' polarization at their actual party mix. Explicit partisans and the
+    rest also differ because they vote for different parties.
+  - So you need two estimands from the same model: Δ standardized to a common party mix for the debate, and unstandardized type means for the decomposition.The current
+    set-up runs them together.
+  - Also, the restriction drops deniers and non-partisans together. The quantity that matters for Garzia's concern is explicit partisans against everyone else, not
+    explicit partisans against deniers.
+
+  2. For AP, "partisans only versus everyone" is not only a question of who is in the sample. Non-partisans have no in-party. An electorate-wide AP measure (Wagner's
+  spread, say) is a different statistic, not the same statistic over a larger population. For the ideological facets the restriction question is purely
+
+  1. The decomposition needs a different estimand from the within-party gap. I think this is the most important point.
+  - The within-party Δ holds the party mix fixed by design. That is what makes it informative for the identity-versus-ideology debate.
+  - The decomposition, and the question of when the partisan restriction does harm, needs the types' polarization at their actual party mix. Explicit
+    partisans and the rest also differ because they vote for different parties.
+  If the intro says so in one sentence, the paper stops looking like two papers. "Lelkes (2016) asked how the forms of mass polarization move. I ask how
+  much partisan attachment contributes to each, and what that implies for comparing polarization across Europe." That also answers the supervisor's
+  question about the dependent variable. The outcome is polarization in its several forms, and the quantity of interest is the attachment gap in each.
+
+  Where I'd still push
+
+  1. The decomposition needs a different estimand from the within-party gap. I think this is the most important point.
+  - The within-party Δ holds the party mix fixed by design. That is what makes it informative for the identity-versus-ideology debate.
+  - The decomposition, and the question of when the partisan restriction does harm, needs the types' polarization at their actual party mix. Explicit
+    partisans and the rest also differ because they vote for different parties.
+  - So you need two estimands from the same model: Δ standardized to a common party mix for the debate, and unstandardized type means for the
+    decomposition. The current set-up runs them together.
+  - Also, the restriction drops deniers and non-partisans together. The quantity that matters for Garzia's concern is explicit partisans against
+    everyone else, not explicit partisans against deniers.
+
+  2. For AP, "partisans only versus everyone" is not only a question of who is in the sample. Non-partisans have no in-party. An electorate-wide AP
+  measure (Wagner's spread, say) is a different statistic, not the same statistic over a larger population. For the ideological facets the restriction
+  question is purely about composition. For vertical AP it is partly about definition. The where/when/which-facet result should say this, or reviewers
+  will.
+
+  3. You can set aside how the facets cause each other for the comparative contribution, but not for the debate. I agree it's no problem for describing
+  the gap facet by facet. But the evaluative account is itself a claim about how the facets connect: the affect gap exists because of the gap in
+  positions and perceptions. So the identity-versus-ideology contribution does depend on it, at least between positions and affect. The
+  distance-adjusted AP is where you address this. It's one specific test, not a general commitment to modeling how the facets connect, but it is the
+  test that makes the European angle on the debate real.
+
+  4. Not every facet can carry every contribution.
+  - The decomposition over time needs facets with a series. In practice that means EES and CSES: extremity, perceived polarization and vertical AP, with
+    LR×EU sorting thinner.
+  - The games give one year, so they support the debate, not the decomposition.
+  - Comparative variation needs both types in usable numbers within parties.
+
+  A small table early on (facet × which contribution it can speak to) would head off the "too much in one paper" objection better than cutting RQs.
+
+  5. Two pieces of wording.
+  - "Within-party identification" will read as a claim to causal identification. Say "within-party comparison" or "conditioning on the vote".
+  - Bayesian modeling with uncertainty is how you deliver the contributions, not one of them. Listed as a contribution, it invites "so what". What it
+    actually buys is partial pooling over sparse party × country × wave cells and uncertainty carried into the decomposition. Say that in the design
+    section.
+
+  On the review, briefly
+
+  Your use of it now fits. Its call to ask "when, for whom, under which conditions" matches your where/when/which facet. Its note that partisan-only and
+  electorate-wide measures disagree (via Garzia) makes the comparative stakes. Its claim that understanding AP requires clarity about the nature of
+  partisanship motivates the within-party gap. That's three citations doing three jobs, none of which needs it to say the evidence is "mixed".
+
+✻ Baked for 34s · done 3:41 PM
+
+❯ can you reprint the output without duplicate copies of sentences, I cannot read this properly                                                         
+
+● Your clarifications fix most of what bothered me: Lelkes as the point of departure, facets as things that can reasonably be called polarization, and
+  measurement as relevance rather than the topic. Here is my response.
+
+  What ties it together
+
+  You have one quantity: the attachment gap in each facet, with the vote held fixed. It does two jobs:
+
+  What ties it together
+
+  You have one quantity: the attachment gap in each facet, with the vote held fixed. It does two jobs:
+
+  - Substantive. Its size, and which facets it shows up in, speak to the identity-versus-ideology debate.
+  - Comparative. Combined with the partisan shares, it tells you where, when and for which facet restricting the sample to partisans changes the conclusions.
+
+  Say this in one sentence early on, and the paper no longer looks like two papers. For example: "Lelkes (2016) asked how the forms of mass polarization
+  move. I ask how much partisan attachment contributes to each, and what that implies for comparing polarization across Europe." That sentence also answers
+  the workshop's question about the dependent variable.
+
+  Where I'd still push
+
+  1. The decomposition needs a second estimand. This is the most important point.
+  - The within-party gap holds the party mix fixed. That is what makes it useful for the debate.
+  - The decomposition needs each type's polarization at its actual party mix, because explicit partisans and the rest also differ in which parties they vote
+    for.
+  - Garzia's concern is about explicit partisans against everyone else (deniers and non-partisans together), not explicit partisans against deniers.
+  - So the model has to deliver two things: a party-standardized gap for the debate, and unstandardized type means for the decomposition.
+
+  2. For affective polarization, restricting to partisans also changes the statistic. Non-partisans have no in-party, so an electorate-wide AP measure such
+  as Wagner's spread is a different statistic, not the same one computed over more people. For the ideological facets, the restriction is purely a question
+  of who is in the sample. For vertical AP it is partly a question of definition.
+
+  3. You can set aside how the facets cause each other for the comparative contribution, but not for the debate. The evaluative account says the affect gap
+  exists because of gaps in positions and perceptions. Testing it therefore needs one specific link: the affect gap at equal distance to the rated party. You
+  don't need a model of how all the facets connect, just that one test.
+
+  4. Not every facet can carry every contribution.
+  - The over-time decomposition needs facets with a time series: extremity, perceived polarization and vertical AP from EES and CSES. LR×EU sorting is
+    thinner.
+  - The games cover one year, so they can inform the debate but not the decomposition.
+  - Comparing countries needs both types in usable numbers within the same parties.
+
+  A small table of facet × contribution would answer "too much for one paper" better than cutting research questions.
+
+  5. Wording.
+  - "Within-party identification" reads as a causal claim. Say "within-party comparison" or "conditioning on the vote".
+  - Bayesian modeling is how you deliver the contributions, not one of them. What it buys you is partial pooling over sparse party × country × wave cells,
+    and uncertainty that carries into the decomposition. Put that in the design section.
+
+  The review
+
+  It supports you in three places without having to claim that the evidence is mixed:
+
+  - Its call to ask "when, for whom, under which conditions" matches your where, when and which facet.
+  - Its point, via Garzia, that partisan-only and electorate-wide measures can disagree shows what is at stake in comparisons.
+  - Its claim that understanding AP first requires clarity about the nature of partisanship motivates the within-party gap.
+
+✻ Baked for 9s · done 3:45 PM
+
+❯ does this sound feasable for a comparative APSR paper?                                                                                                     
+
+● Feasible, but probably not in its full current scope. Here is how I see it.
+
+  What fits APSR
+
+  - A general-interest question. Whether partisan hostility comes from identity or from policy is one of the field's central open questions, and the new
+    review says it is unresolved. Contributing to that is APSR material. "Polarization in Europe" alone would not be.
+  - Leverage the US cannot offer. Holding the vote fixed while attachment varies is a real design argument, not just new cases.
+  - A clear payoff for comparative work. Showing where restricting the sample to partisans changes the conclusions concerns everyone who uses the standard AP
+    indices.
+
+  What makes it hard
+
+  1. Scope. Six facets, four sources, 25 countries, two decades, a decomposition and the games will not fit in an APSR article of roughly 12,000 words.
+     Reviewers will read that much as either unfocused or thin on each part.
+  2. A descriptive design facing a causal readership. The AP field, including the review's authors, thinks in experiments. Selection through the vote will be
+     the first objection. The bracketing logic is your answer, and it needs to be visible in the main text, not tucked into the appendix.
+  3. The venue's track record. The closest comparable work, Lelkes 2016 and Garzia et al. 2023, appeared in POQ. That doesn't rule out APSR, but it suggests
+     that facets plus composition is not enough on its own. The theoretical payoff has to carry the paper.
+  4. Mixed or null results. If the gap turns out small everywhere, the paper has to show beforehand why a small gap is informative. That means stating in
+     advance what the redundancy account predicts and having enough power to detect a gap of a size that would matter.
+
+  What I'd do to make it APSR-shaped
+
+  - Spine: the identity-versus-ideology debate, tested with the vote held fixed.
+  - Main facets: affect, with positions and perceptions as the contrasts that tell the accounts apart. The full set of facets can follow Lelkes, with the
+    secondary ones reported compactly or in the appendix.
+  - Payoff section: the decomposition, restricted to the facets that have a time series, as the answer to "when does the partisan-only restriction matter".
+  - Composition (RQ1): in the main text only as much as the decomposition needs. The full dealignment and realignment analysis could be a companion paper.
+  - A feasibility test: if the paper can rest on two figures, it fits. One would show the attachment gap by facet, pooled across Europe with its uncertainty.
+    The other would show the decomposition of trends by facet. If it needs more than that, it is still too big.
+
+  Fallback
+
+  If the results come out mainly descriptive or measurement-flavored, AJPS, JOP, BJPolS or CPS fit the same paper well, and POQ fits a version focused on
+  measurement. That's worth having in mind now, not as a sign that APSR is unrealistic, but because it tells you which parts to protect if you have to cut.

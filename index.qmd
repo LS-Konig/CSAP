@@ -41,6 +41,26 @@ format:
   docx: default
 ---
 
+
+
+
+
+- The many faces of polarization 
+
+- the prominence of partisanship in polarization literature
+
+- but: no systematic analyses of the role of partisanship for polarizations across time, space (within europe), and facets of polarization
+
+- study 1: partisanship over time in europe
+
+- study 2: within-party contrast: what does partisanship *add* to various forms of polarization?
+
+- study 3: decomposition analysis: how much of over time trends is attributable to partisan change vs within-group increases in polarization?
+
+- depending on results: comparative extension (by country / party family)
+
+
+
 # Introduction {#sec-intro}
 
 Over the past decade, the study of affective polarization (AP) has placed partisan identity at the center of political conflict.
