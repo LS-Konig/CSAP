@@ -1,6 +1,6 @@
 ---
-last_modified: 2026-11-16
-scope: agreed empirical design, organized by the four studies (RQ1–RQ4): question, shared building blocks, per-RQ design, estimands, model building, open decisions
+last_modified: 2026-12-15
+scope: agreed empirical design for one question, with RQ1–RQ4 as its parts: question, shared building blocks, per-RQ design, estimands, model building, open decisions
 ---
 
 # Design
@@ -12,45 +12,55 @@ estimand. Data mechanics and coverage live in `data.md`. The argument, step by s
 **Status.** Tristan and Claude agreed this design in a consult on 2026-10-20 and reorganized it
 around the four studies on 2026-11-12. **It states no finding.** RQ1 and RQ2 are designed;
 RQ3 and RQ4 are deliberately open until results come in. The model-building ladder is a
-guide, not a fixed sequence.
+guide, not a fixed sequence. On 2026-12-14 the paper was narrowed to one question with affect
+as the headline facet (argument in `argument.qmd`); the four RQs are now parts of that
+question with different roles, not co-equal studies.
 
 ## Question and contributions
 
-**What does partisanship *itself* contribute to the different forms of polarization?**
-"Partisanship" means reporting an attachment to a party. It is compared with respondents of
-the same party who deny one.
+**How much does partisan attachment, net of the vote it usually comes with, add to each form
+of polarization?** "Attachment" means reporting an attachment to a party. It is compared with
+respondents of the same party who deny one. Lelkes (2016) is the point of departure: the forms
+of mass polarization need not move together. **The outcome is polarization, with affective
+polarization as the headline**; the quantity of interest is the **attachment gap in each
+facet**, estimated by within-party comparison. The step-by-step argument is in `argument.qmd`.
 
-Framing (agreed 2026-11-09; the argument is written out in `index.qmd` §Introduction and §What Partisanship Could Add to Polarization; restructured 2026-11-16: opens with AP research measuring partisan identity via closeness items, theory and RQs aligned one to one (§2.1 RQ1 … §2.4 RQ4); the weighted sum P = Σ_t s_t P_t appears only in §2.4 and is unnamed, "decomposition" is reserved for RQ4): polarization is a
-property of a distribution, so every measure implies a population. Studies define partisans by
-attachment or by vote as if interchangeable; that choice presupposes an answer to what
-attachment adds beyond the vote. Three readings of partisanship: **redundancy** (renamed from "functional" on 2026-11-16, because Shively's functional model is a heuristic account; attachment
-restates the vote), **evaluative** (standing judgment of policy and performance), **identity**
-(group identity, with an in-group and an out-group variant). The US party-vs-policy debate is
-the evaluative vs. identity contrast on one facet. Dealignment in the 21st century is an open
-question, answered by the composition analysis, not assumed.
+Framing (narrowed 2026-12-14; earlier versions 2026-11-09 and 2026-11-16 in `index.qmd` §Introduction, not yet revised). Three readings of partisanship:
 
-The four studies:
+- **redundancy**: attachment restates the vote (renamed from "functional" on 2026-11-16, because Shively's functional model is a heuristic account);
+- **evaluative**: a standing judgment of policy and performance;
+- **identity**: a group identity, with an in-group and an out-group variant.
 
-| RQ | Question | Status |
-|---|---|---|
-| **RQ1 Who** | partisan composition and its change since 2000: dealignment, realignment | designed |
-| **RQ2 What** | whether and what kind: the profile of Δ across facets, in-group vs. out-group locus | designed |
-| **RQ3 Where** | how the contribution of attachment varies across countries, parties and time | open |
-| **RQ4 So what** | composition vs. polarization within types as sources of change | open |
+The US party-vs-policy debate is the evaluative vs. identity contrast. Both readings predict an affect gap, so the affect gap is read against the gaps in **positions and perceptions**. The one link between facets the debate needs is the affect gap at equal distance to the rated party.
+
+The measurement argument is the **payoff, not the topic**. Polarization implies a population, and partisan-only measures mix composition with polarization. The gap, together with the partisan shares, therefore tells where, when and for which facet restricting the sample to partisans changes conclusions. Dealignment in the 21st century is an open question, answered by the composition analysis, not assumed.
+
+The four RQs are parts of the one question, each with its own role:
+
+| RQ | Role | Question | Status |
+|---|---|---|---|
+| **RQ2 What** | the core: the debate | the attachment gap per facet, with affect as the headline; in-group vs. out-group locus | designed |
+| **RQ4 So what** | the payoff | composition vs. polarization within types as sources of change; when the partisan restriction matters | open |
+| **RQ1 Who** | the weights of the decomposition | partisan composition and its change since 2000 | designed |
+| **RQ3 Where** | comparative extension, depending on results | how the gap varies across countries, parties and time | open |
 
 Contributions:
 
-- polarization and AP measurement: the population of inference made explicit (RQ1, RQ4);
-- partisanship research: the European question of what attachment is, answered by its consequences (RQ2);
-- comparative research: 21st-century composition and a decomposition of change (RQ1, RQ3, RQ4).
+- the identity-vs-ideology debate, from a European angle: the vote held fixed, several out-parties at different distances (RQ2);
+- a comparative payoff: where, when and for which facet partisan-only measures mislead (Garzia et al. 2023) (RQ4, with RQ1 and RQ3).
+
+Bayesian modelling is a **means, not a contribution**. It provides partial pooling over sparse party × country × wave cells and carries uncertainty into the decomposition.
+
+Open (framing): the opening hook (the concrete contrast "two voters of the same party…" vs. the US debate exported), and whether composition beyond what the decomposition needs is split off as a companion paper. Ideas set aside by the narrowing are parked in `CLAUDE.md`.
 
 Europe offers leverage the US lacks. Attachment and vote come apart, and every respondent faces
 several out-parties at varying policy distances.
 
 Prose conventions: types are explicit partisans, deniers, leaners, mismatched partisans,
 non-partisans; facets always in ladder order (extremity, sorting, perceived polarization,
-perceived sorting, vertical attitudinal AP, horizontal behavioral AP); sources EES, CSES, ESS,
-EU25; American spelling; first person singular.
+perceived sorting, vertical attitudinal AP, horizontal behavioral AP), with affect named as the
+headline; "within-party comparison" or "conditioning on the vote", never "identification";
+sources EES, CSES, ESS, EU25; American spelling; first person singular.
 
 ## Shared building blocks
 
@@ -91,13 +101,19 @@ The quantities of interest are contrasts of marginal means, not coefficient arit
 - $\Delta AP = AP_{\text{explicit}} - AP_{\text{denier}}$, and the analogous contrasts for the other types
 - **g-computation** from the fitted model: set type and relation counterfactually, predict with all varying effects, and average with respondent weights over parties in common support (`ap_draws()` in notebook r2.02).
 - **Group-level quantities** (dispersion, bimodality, alignment) are computed on a type's predicted distribution mixed with **common party weights**. Otherwise "deniers are more dispersed" could only mean "deniers vote for more varied parties".
+- **Two estimands from one model.** A gap **standardized to a common party mix**, for the debate (RQ2), and **type means at the actual party mix**, for the decomposition (RQ4). Explicit partisans and the rest also differ in which parties they vote for, so the decomposition cannot use the standardized gap.
+- **The restriction contrast** for the payoff is explicit partisans against everyone else (deniers and non-partisans together), not explicit partisans against deniers.
+- **For AP, restricting to partisans changes the statistic.** Non-partisans have no in-party, so an electorate-wide AP measure (e.g. Wagner's spread) is a different statistic, not the same one over more people. For the ideological facets the restriction concerns only who is in the sample.
 - The **same estimand at every model step**, so that the steps can be compared.
 - **Cross-outcome comparisons** in SD units, reported as posterior probabilities. The attitudinal vs. behavioral comparison is made on EU25 only (same respondents).
 - The posterior reflects sampling uncertainty and the pooling assumptions. It does not reflect selection or the composition of a group.
 
-## RQ1 Who: composition, dealignment, realignment
+## RQ1 Who: composition as the weights of the decomposition
 
-Agreed 2026-11-12. Subquestions (the `index.qmd` notes block was removed on 2026-11-16; RQ1 theory is in §Who Is Partisan?):
+Agreed 2026-11-12; role narrowed 2026-12-14. Composition supplies the shares $s_t$ in
+$P = \sum_t s_t P_t$ and their change, and is studied as far as the decomposition needs that.
+Subquestions 3 (realignment) and 4 (measurement) go beyond those needs; a full dealignment and
+realignment analysis is parked in `CLAUDE.md` as a possible companion paper. Subquestions (the `index.qmd` notes block was removed on 2026-11-16; RQ1 theory is in §Who Is Partisan?):
 
 1. **Levels.** How electorates split into the types, pooled and by country.
 2. **Dealignment.** Whether the attached share has fallen since 2002, and where; and if so by **detachment** (explicit → denier: still voting, no tie) or **disengagement** (→ non-partisan: neither).
@@ -128,11 +144,13 @@ Agreed 2026-11-12. Subquestions (the `index.qmd` notes block was removed on 2026
 - Country trend shape in the model (factor smooths where the data allow) and a time-since-election term.
 - Whether the attached non-voter is reported as its own type.
 
-## RQ2 What: the profile of Δ across facets
+## RQ2 What: the attachment gap, with affect as the headline
 
-Inferential goals: a **pooled European type contrast** per outcome (the main result), and the
-**readings diagnostic**: the profile of type contrasts across outcomes, read against the
-redundancy, evaluative and identity readings, plus the tests in step 9 of the model building.
+Inferential goals:
+
+- the **pooled European affect gap** (vertical and behavioral AP): the main result;
+- the gaps in **positions and perceptions**, as the contrasts that tell the evaluative and identity readings apart (the redundancy reading predicts zero everywhere);
+- the **distance test**: the affect gap at equal distance to the rated party (ladder step 9), the one link between facets the debate needs. Not a model of how all facets connect.
 
 ### Outcomes
 
@@ -144,6 +162,19 @@ redundancy, evaluative and identity readings, plus the tests in step 9 of the mo
 | **4 Perceived party sorting** | EES, EU25; over time | respondent × placed party | how aligned a respondent's own LR and EU placements are across parties | Δ perceived alignment; Δ excess over actual alignment | as 3 | few parties per respondent, so pool across respondents rather than computing a per-person correlation |
 | **5 Vertical attitudinal AP** (+ EES 2024 horizontal attitudinal) | EES (PTV), CSES (like/dislike), EU25 thermometer; EES 2024 ratings of party supporters | respondent × rated party | in vs. out rating | $AP_t$, $\Delta AP$; two in-relations for mismatched; gradient in distance to the target | ratings in respondents and target parties; respondents in party × country × survey; time | relation coded per target; PTV is not pure affect, so it is a separate operationalization; EES 2024 fills the horizontal-attitudinal cell |
 | **6 Horizontal behavioral AP** | EU25 games, 2019 only | respondent × round | tokens to a co- vs. out-partner | $AP_t$, $\Delta AP$, split into **in-group favoritism** (co vs. control) and **out-group derogation** (control vs. out) | rounds in respondents in party × country | see *Games specifics* |
+
+**Facet × contribution.** Not every facet carries every contribution (`argument.qmd` A16).
+"Thin" is provisional until the coverage table exists. Comparison needs both types in usable
+numbers within the same parties.
+
+| Facet | Debate (RQ2) | Decomposition (RQ4) | Comparison (RQ3) |
+|---|---|---|---|
+| Extremity | ✓ | ✓ (EES, CSES) | ✓ |
+| Sorting | ✓ | thin | ✓ |
+| Perceived polarization | ✓ | ✓ (EES, CSES) | ✓ |
+| Perceived sorting | ✓ | thin | ✓ |
+| **Vertical AP** (headline) | ✓ | ✓ (EES, CSES) | ✓ |
+| Horizontal behavioral AP | ✓ | ✗ (one year) | ✓ |
 
 Sorting means the two dimensions becoming more strongly correlated (the HMS deck's
 *Sortierung*). Sorting of respondents relative to their party's position is **out of scope**.
@@ -221,7 +252,8 @@ result; the step that moves it is informative.
 
 ## RQ3 Where: across countries, parties and time (open)
 
-Deliberately open until RQ2 results exist. What is fixed: the comparative figure comes from
+A comparative extension; its scope depends on the RQ2 results. Deliberately open until RQ2
+results exist. What is fixed: the comparative figure comes from
 ladder steps 3–4 (contrast varying by country and party), the over-time figure from step 7.
 Context expectations (cleavage parties, party-system polarization, new-cleavage parties;
 `index.qmd` §Where and When Does Attachment Matter More?) guide interpretation; with 25 countries and noisy context measures they
@@ -234,6 +266,11 @@ differences between countries are split, on the posterior draws, into the **mix 
 (composition, from RQ1) and **polarization within types** (from RQ2). The composition
 trajectories map to scenarios (`index.qmd` §Composition or Change Within Types?): dealignment with
 concentration, dealignment with alienation, stabilization, realignment.
+
+- It uses **type means at the actual party mix**, not the standardized gap (see *General estimand rules*).
+- It covers only the facets with a time series (see *Facet × contribution*).
+- For vertical AP it reports that restricting to partisans changes the statistic, not only the sample.
+- This is the payoff: where, when and for which facet partisan-only measures mislead.
 
 ## Cross-cutting design facts
 

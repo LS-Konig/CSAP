@@ -9,117 +9,208 @@ The argument ledger. Not rendered by the project (not in _quarto.yml).
 Format of a step:
 
 **A<n>.** short name
+
 - P1: premise
 - P2: premise (a premise that is another step's conclusion cites it: "C(A2)")
 - ⇒ C: conclusion
 - *status*: agreed (date, where) | open
 
 Only agreed steps go in. Open questions stay as headings until they are settled.
+
+Restructured 2026-12-15 from the four co-equal studies (RQ1–RQ4) to one question with
+affect as the headline facet, the measurement argument as payoff, and composition as
+input to the decomposition (discussion of 2026-12-14). Ideas the narrowing leaves out are
+parked in `.claude/CLAUDE.md` (Parked ideas).
 -->
 
-# Framing
+# Question
 
-**A1.** Polarization implies a population
+**A1.** The question
 
-- P1: Polarization is a property of a distribution of orientations.
-- P2: A distribution is defined over a set of people.
-- ⇒ C: Every measure of polarization implies a population of inference.
-- *status*: agreed (2026-11-09, `index.qmd` §1)
+- P1: The forms of mass polarization need not move together, so they have to be studied side by side (Lelkes 2016).
+- P2: AP research puts partisan identity at the centre and measures it with attachment or closeness items; understanding AP requires clarity about what partisanship is (Iyengar et al. 2026).
+- P3: An attachment usually comes with a vote for the same party, so what is attributed to identity may belong to the vote.
+- ⇒ C: The question is how much partisan attachment, net of the vote it usually comes with, adds to each form of polarization.
+- *status*: agreed (2026-12-14, chat)
 
-**A2.** Partisan-only measures mix two quantities
+**A2.** Outcome, explanatory variable, quantity
 
-- P1: A measure computed among partisans depends on who the partisans are and on how polarized they are.
-- P2: The share reporting an attachment differs across countries, wordings and years.
-- ⇒ C: Comparisons of partisan-only measures across countries or over time confound composition with polarization within partisans.
-- *status*: agreed (2026-11-09, `index.qmd` §1)
+- P1: The facets are things that can reasonably be called polarization, not separate entities; how they cause each other is not the question (except A6).
+- P2: The identity-versus-ideology debate concerns affect, and affect is what the AP literature cares about.
+- ⇒ C: The outcome is polarization, with affective polarization as the headline. The explanatory variable is attachment net of the vote. The quantity of interest is the attachment gap in each facet, estimated by a within-party comparison (conditioning on the vote), not by identification.
+- *status*: agreed (2026-12-14, chat)
 
-**A3.** The choice of population presupposes a substantive answer
-
-- P1: C(A1).
-- P2: Studies define partisans by attachment or by vote.
-- P3: The two populations describe the same phenomenon only if attachment adds nothing beyond the vote.
-- ⇒ C: Choosing the population presupposes an answer to what attachment itself contributes to polarization.
-- *status*: agreed (2026-11-09, `index.qmd` §1)
-
-**A4.** Europe allows the vote to be held fixed
+**A3.** Europe allows the vote to be held fixed
 
 - P1: In European multiparty systems, attachment and vote come apart: voters of one party differ in whether they report an attachment.
 - P2: Comparing them within the party holds fixed the party's policy signal, its out-parties and its elite cues.
-- ⇒ C: The contribution of attachment can be studied with the vote held fixed, which two-party systems do not allow.
-- *status*: agreed (2026-11-09, `index.qmd` §1)
+- P3: Each voter faces several out-parties at different policy distances.
+- ⇒ C: The contribution of attachment can be studied with the vote held fixed and with distance to the rated party varying, which two-party systems do not allow.
+- *status*: agreed (2026-11-09, `index.qmd` §1; P3 added 2026-12-14, chat)
 
-# RQ1 Who
+# The debate: identity versus ideology
 
-**A5.** Dealignment and realignment are not alternatives
+**A4.** The redundancy reading is a null the design must be able to show
 
-- P1: Dealignment concerns how many citizens report an attachment.
-- P2: Realignment concerns which parties attachment goes to.
-- ⇒ C: Both can hold at once; a stable attached share is not evidence for realignment.
-- *status*: agreed (2026-11-12, chat)
-
-**A6.** Realignment of attachment needs conversion, not partisan shares
-
-- P1: The distribution of partisans over party families follows the families' vote shares.
-- P2: A shift in partisans that only follows a shift in votes says nothing about attachment.
-- ⇒ C: Realignment of attachment shows in conversion, P(attached | voted for family f), or in a family's share among partisans against its share among voters.
-- *status*: agreed (2026-11-12, chat)
-
-**A7.** Aggregate dealignment can come from vote shifts alone
-
-- P1: Attached share = Σ_f vote share_f × conversion_f.
-- P2: Votes can move from high-conversion to low-conversion parties with every family's conversion unchanged.
-- ⇒ C: A falling attached share can be electoral change, so its change splits into vote mix and within-family conversion.
-- *status*: agreed (2026-11-12, chat)
-
-**A8.** The partisan types split dealignment in two
-
-- P1: An explicit partisan who loses the tie can keep voting (→ denier) or stop voting as well (→ non-partisan).
-- P2: These paths imply different consequences for polarization (concentration vs. alienation).
-- ⇒ C: Dealignment is reported as detachment and disengagement, not as one falling share.
-- *status*: agreed (2026-11-12, chat)
-
-**A9.** RQ1 describes the population RQ2 studies
-
-- P1: Most polarization outcomes of RQ2 come from the EES (and EU25, with EES wording).
-- P2: Composition read from another source would describe a population the main analysis does not use.
-- ⇒ C: The EES is the backbone of RQ1; ESS validates, CSES adds the leaner probe.
-- *status*: agreed (2026-11-12, chat)
-
-# RQ2 What
-
-**A10.** The functional reading is a null the design must be able to show
-
-- P1: Under the functional reading, attachment restates the vote.
+- P1: Under the redundancy reading, attachment restates the vote.
 - P2: Explicit partisans and deniers of one party share the vote.
-- ⇒ C: The functional reading predicts Δ = 0 on every facet.
-- *status*: agreed (2026-11-09, `index.qmd` §3)
+- ⇒ C: The redundancy reading predicts a gap of zero on every facet.
+- *status*: agreed (2026-11-09, `index.qmd` §3; renamed from "functional" 2026-11-16)
 
-**A11.** The profile, not one estimate, discriminates
+**A5.** Positions and perceptions separate the accounts
 
-- P1: The evaluative reading locates attachment's contribution in policy: Δ largest on positions, fading toward affect and behavior.
-- P2: The identity reading locates it in groups: Δ small on positions, growing toward affect and behavior.
-- P3: Both predict that partisans dislike opponents more.
-- ⇒ C: Only the pattern of Δ across the ordered facets separates the readings.
-- *status*: agreed (2026-11-09, `index.qmd` §3)
+- P1: The evaluative reading locates attachment's contribution in policy: the gap is largest on positions and fades toward affect and behavior.
+- P2: The identity reading locates it in groups: the gap is small on positions and grows toward affect and behavior.
+- P3: Both predict an affect gap: attached partisans dislike opponents more.
+- ⇒ C: The affect gap alone cannot decide between the readings. It has to be read against the gaps in positions and perceptions.
+- *status*: agreed (2026-11-09, `index.qmd` §3; recast with affect as headline 2026-12-14, chat)
 
-**A12.** The contrasts bracket rather than identify
+**A6.** The distance test
+
+- P1: The evaluative reading claims that the affect gap exists because of the gaps in positions and perceptions.
+- P2: C(A3): distance to the rated party varies within respondent.
+- ⇒ C: The debate needs one link between facets: the affect gap at equal distance to the rated party (a controlled direct effect, because distance is partly a consequence of attachment). It does not need a model of how all facets connect.
+- *status*: agreed (2026-12-14, chat)
+
+**A7.** The contrasts bracket rather than identify
 
 - P1: Every type contrast is selected by the vote in its own way.
 - P2: The direction of that selection decides whether a contrast is a floor or a ceiling.
 - ⇒ C: No single contrast identifies the contribution of attachment; read together, and in the order their conditions imply, they bracket it.
 - *status*: agreed (2026-10-20, `design.md`)
 
-**A13.** Only the games give a causal quantity
+**A8.** Only the games give a causal quantity
 
 - P1: In the EU25 games the partner's party is randomized within type.
 - P2: Partisan type itself is not randomized.
 - ⇒ C: The label effect $AP_t$ is causal for each type; its difference between types, $\Delta AP$, is descriptive.
 - *status*: agreed (2026-10-20, `design.md`)
 
-# RQ3 Where
+# The payoff: comparing polarization
 
-*open*
+**A9.** Polarization implies a population
 
-# RQ4 So what
+- P1: Polarization is a property of a distribution of orientations.
+- P2: A distribution is defined over a set of people.
+- ⇒ C: Every measure of polarization implies a population of inference.
+- *status*: agreed (2026-11-09, `index.qmd` §1)
 
-*open*
+**A10.** Partisan-only measures mix two quantities
+
+- P1: A measure computed among partisans depends on who the partisans are and on how polarized they are.
+- P2: The share reporting an attachment differs across countries, wordings and years.
+- ⇒ C: Comparisons of partisan-only measures across countries or over time confound composition with polarization within partisans.
+- *status*: agreed (2026-11-09, `index.qmd` §1)
+
+**A11.** The choice of population presupposes a substantive answer
+
+- P1: C(A9).
+- P2: Studies define partisans by attachment or by vote.
+- P3: The two populations describe the same phenomenon only if attachment adds nothing beyond the vote.
+- ⇒ C: Choosing the population presupposes an answer to the question of A1. This is the relevance of the question, not its topic.
+- *status*: agreed (2026-11-09, `index.qmd` §1; demoted to payoff 2026-12-14, chat)
+
+**A12.** The gap tells when the partisan restriction matters
+
+- P1: C(A10), C(A11).
+- P2: Partisan-only and electorate-wide measures can disagree (Garzia et al. 2023, via Iyengar et al. 2026).
+- ⇒ C: The attachment gap, combined with the partisan shares, shows where, when and for which facet restricting the sample to partisans changes the conclusions.
+- *status*: agreed (2026-12-14, chat)
+
+**A13.** Two estimands from one model
+
+- P1: The within-party gap holds the party mix fixed; that makes it informative for the debate.
+- P2: Explicit partisans and the rest also differ in which parties they vote for, and the decomposition needs each type's polarization as it is.
+- ⇒ C: The model delivers two quantities: a gap standardized to a common party mix, for the debate, and type means at the actual party mix, for the decomposition.
+- *status*: agreed (2026-12-14, chat)
+
+**A14.** The restriction contrast is explicit partisans against everyone else
+
+- P1: Restricting to partisans drops deniers and non-partisans together.
+- ⇒ C: For the payoff, the relevant contrast is explicit partisans against all others, not explicit partisans against deniers.
+- *status*: agreed (2026-12-14, chat)
+
+**A15.** For AP, the restriction also changes the statistic
+
+- P1: Non-partisans have no in-party.
+- P2: An electorate-wide AP measure (e.g. Wagner's spread) is therefore a different statistic, not the same statistic over more people.
+- ⇒ C: For the ideological facets the restriction concerns only who is in the sample; for vertical AP it is partly a question of definition.
+- *status*: agreed (2026-12-14, chat)
+
+**A16.** Not every facet carries every contribution
+
+- P1: The decomposition needs facets with a time series: extremity, perceived polarization and vertical AP (EES, CSES); LR×EU sorting is thinner.
+- P2: The games cover one year.
+- P3: Comparing countries needs both types in usable numbers within the same parties.
+- ⇒ C: Each facet is assigned the contributions its data can carry (debate, decomposition, comparison); the games inform the debate only.
+- *status*: agreed (2026-12-14, chat)
+
+# Composition: the weights of the decomposition
+
+**A17.** Composition enters as weights
+
+- P1: With types $t$ of shares $s_t$ and polarization $P_t$ within type, $P = \sum_t s_t P_t$.
+- P2: C(A13): $P_t$ comes as type means at the actual party mix.
+- ⇒ C: Composition is studied as far as the decomposition needs the $s_t$ and their change.
+- *status*: agreed (2026-12-14, chat)
+
+**A18.** Dealignment and realignment are not alternatives
+
+- P1: Dealignment concerns how many citizens report an attachment.
+- P2: Realignment concerns which parties attachment goes to.
+- ⇒ C: Both can hold at once; a stable attached share is not evidence for realignment.
+- *status*: agreed (2026-11-12, chat)
+
+**A19.** Realignment of attachment needs conversion, not partisan shares
+
+- P1: The distribution of partisans over party families follows the families' vote shares.
+- P2: A shift in partisans that only follows a shift in votes says nothing about attachment.
+- ⇒ C: Realignment of attachment shows in conversion, P(attached | voted for family f), or in a family's share among partisans against its share among voters.
+- *status*: agreed (2026-11-12, chat)
+
+**A20.** Aggregate dealignment can come from vote shifts alone
+
+- P1: Attached share = Σ_f vote share_f × conversion_f.
+- P2: Votes can move from high-conversion to low-conversion parties with every family's conversion unchanged.
+- ⇒ C: A falling attached share can be electoral change, so its change splits into vote mix and within-family conversion.
+- *status*: agreed (2026-11-12, chat)
+
+**A21.** The partisan types split dealignment in two
+
+- P1: An explicit partisan who loses the tie can keep voting (→ denier) or stop voting as well (→ non-partisan).
+- P2: These paths imply different consequences for polarization (concentration vs. alienation).
+- ⇒ C: Dealignment is reported as detachment and disengagement, not as one falling share.
+- *status*: agreed (2026-11-12, chat)
+
+**A22.** Composition is read from the source the main analysis uses
+
+- P1: Most polarization outcomes come from the EES (and EU25, with EES wording).
+- P2: Composition read from another source would describe a population the main analysis does not use.
+- ⇒ C: The EES is the backbone of the composition analysis; ESS validates, CSES adds the leaner probe.
+- *status*: agreed (2026-11-12, chat)
+
+# Means
+
+**A23.** What Bayesian modelling buys
+
+- P1: Party × country × wave cells are sparse, and the decomposition combines two estimated quantities.
+- ⇒ C: Partial pooling over sparse cells and uncertainty carried into the decomposition are how the contributions are delivered, not a contribution of their own.
+- *status*: agreed (2026-12-14, chat)
+
+# Open
+
+## The opening hook
+
+*open*: the concrete contrast ("two voters of the same party…") vs. the US debate exported ("parties or policy?").
+
+## Where and when the gap is larger
+
+*open* until results exist: comparative variation across countries, parties and time.
+
+## Decomposition results and scenarios
+
+*open* until results exist: which composition scenario (concentration, alienation, stabilization, realignment) the data support.
+
+## Composition as a companion paper
+
+*open*: whether the composition analysis beyond A17's needs is split off.

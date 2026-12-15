@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Last modified: 2026-11-12
+Last modified: 2026-12-15
 
 This is the entry point. It holds only what every task needs. The detail lives in the
 context files indexed below, and you should open those only when a task needs them.
@@ -12,7 +12,7 @@ democracies**. It uses the thermometer ratings and the conjoint trust/dictator g
 Hilpert & König (2024), together with EES, CSES and ESS for the over-time side. The authors are Tristan
 Muno and Thomas König, University of Mannheim. The paper is targeted at APSR or another general-interest journal.
 
-## Status (as of 2026-10-20)
+## Status (as of 2026-12-15)
 
 **The framing is being restarted.** On 2026-09-08 the repo was stripped back to a manuscript
 stub, the deck, the data and a notebook template, so that a new argument can be built without
@@ -29,6 +29,25 @@ On 2026-11-12 the project was reorganized around **four studies, RQ1–RQ4** (wh
 so what): `design.md` is structured by RQ, `code/` has one folder per RQ, and the argument is
 pinned down step by step in `argument.qmd` (root). RQ1 and RQ2 are designed; RQ3 and RQ4 stay
 open until results exist.
+
+On 2026-12-14 the paper was **narrowed to one question**: how much partisan attachment, net of
+the vote, adds to each form of polarization, with **affect as the headline facet**. The RQs are
+now parts with different roles: RQ2 the core (the identity-vs-ideology debate), RQ4 the payoff
+(when partisan-only measures mislead), RQ1 the weights of the decomposition, RQ3 a comparative
+extension depending on results. `index.qmd` has not yet been revised to match.
+
+## Parked ideas
+
+On 2026-12-14 the paper was narrowed: affect is the headline facet, the measurement argument
+is the payoff, and composition only supplies the weights of the decomposition (`argument.qmd`).
+The ideas below are left out on purpose but could carry contributions of their own:
+
+- **Dealignment vs. realignment in Europe since 2000** (conversion, vote mix vs. within-family conversion, detachment vs. disengagement): a companion paper, "Who is partisan in Europe, and what does that do to comparisons of polarization?"
+- **The population of inference as a measurement paper**: partisan-only vs. electorate-wide polarization measures (POQ-type).
+- **A full Lelkes-style ladder for Europe**: all six facets as equal outcomes, including sorting and perceived sorting.
+- **Causal structure between facets**: how positions, perceptions and affect drive each other.
+- **Explaining cross-country variation**: context hypotheses (cleavage parties, party-system polarization, new-cleavage parties) tested rather than described.
+- **Leaners and wording effects across studies**: how much of the level differences in partisanship comes from the items.
 
 ## No claim is settled
 
@@ -77,10 +96,10 @@ quarto render presentation_hms.qmd      # RevealJS deck (HMS, German)
 
 | File | Read when… | Last modified |
 |------|-----------|---------------|
-| `.claude/design.md` | the task concerns any of the four studies (RQ1–RQ4), the partisan types and their contrasts, sources, outcomes, the limits of the contrast, estimands, model building, or `index.qmd`'s draft | 2026-11-16 |
+| `.claude/design.md` | the task concerns the question or any of its four RQ parts, the partisan types and their contrasts, sources, outcomes, the limits of the contrast, estimands, model building, or `index.qmd`'s draft | 2026-12-15 |
 | `.claude/data.md` | editing any `code/` notebook, joining sources, matching parties, or reasoning about coverage, item codings or variable names | 2026-11-12 |
 | `.claude/workflow.md` | adding files or notebooks (naming scheme), rendering, committing data, or working with the literature submodule, its books/volumes, summaries or lit tools (repo layout, pipeline order, Quarto quirks, LFS, bib↔pdf/md conventions, summary workflow, `lit_status`/`lit_index`/`lit_search`) | 2026-11-26 |
-| `argument.qmd` (root) | the task concerns the logic of the argument; Tristan's ledger of premises ⇒ conclusions. Add a step only once it is agreed, never as a draft | 2026-11-12 |
+| `argument.qmd` (root) | the task concerns the logic of the argument; Tristan's ledger of premises ⇒ conclusions. Add a step only once it is agreed, never as a draft | 2026-12-15 |
 
 ## Maintaining this system
 
