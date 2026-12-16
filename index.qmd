@@ -59,6 +59,91 @@ format:
 
 - depending on results: comparative extension (by country / party family)
 
+fig 1: attachement gap by facet
+
+fig 2: trend decomposition
+
+
+# Introduction
+
+Polarization is a trendy, yet analytically vague term.
+
+
+# The many faces of polarization
+
+As many other scholars have already pointed out, the term polarization has been used to describe a different set of phenomena.
+
+This analytical vagueness has been fueling both discussion about the validity of statements like "this country is polarized", oftentimes resembling differences in conceptual understanding instead of empirical debates.
+
+In the most general (sociel scientific) sense, polarization refers to some sort of alignment or orientation/concentration along some dimensions.
+
+who is polarized? elites (MPs, government members, highly influential persons), media, partisans, voters, people?
+polarization as a state vs dynamic: does polarization refer to some configuration at one point in time, or to a trend over time?
+
+what is polarized? opinions/attitudes/ideology, perceptions, social behaviors, network interactions?
+
+Focussing on polarization of attitudes first, several analytical properties of a distribution (leaving aside for now whether that distribution ought to represent voters, partisans, politiciancs etc.) can reasonably be called polarization, which I summarize in the next paragraph.
+I do not claim to provide a complete description.
+
+The first two relate to the shape of a distribution.
+First, a distribution that is spread wider (e.g. formalized through a higher standard deviation) represents a more polarized distribution than one that is more tighly concentrated around the mean.
+The intuitive notion is that with increasing probability of observing extreme values, a distribution is more polarized.
+This notion is even more clear if instead of comparing two distributions, one imagines a single distribution which over time spreads wider.
+Such a development clearly matches the intuition of an increasing polarization.
+
+Second, if one continues the thought experiment of an increasingly wide (bounded gaussian) distribution, at one point the distribution turns to a bimodal u-shaped one.
+Some authors in the past argued that the appearance of bimodality proves a necessary condition for calling a distribution polarized.
+While it seems to be a stricter definition at first, it at the extreme end leads to the paradoxical setting in which the process of an increasingly wide spread (and at some point bimodal) gaussian distribution itself counts only as polarization if it "reached" the bimodal shape.
+
+A third notion refers to not just one dimension of opinions or attitudes, but the correlation among multiple dimensions.
+Sometimes called consistency, sometimes social sorting, the fundamental intuition is similar: if the position on one (e.g. issue) dimension better predicts positions on other dimensions (within sample over time or in comparison to another sample), then opinions on multiple (previously or elsewhere unrelated) dimensions align more along one underlying single dimension, clearly fitting the notion of polarization.
+This has been widely studied in the American context, where consistency referes to the degree to which survey responses across multiple issue items match the ideological dimension of the conservative-liberal scale.
+Partisan sorting has been used in that context to describe the sorting of partisanship and ideology.
+E.g. whereas for most of the post WW2 era, there have been substantial amounts of self-reported conservative Democrats and liberal Republicans in the ANES, this is no longer the case.
+Social sorting can be thought of as the sorting extension to the notion of social groups, where the correlation concerns not positions/attitudes on a scale but (social) group memberships.
+The fundamental notion however in all cases is that these sorting processes can credibly be called polarization, as it depicts the orientation/alignment across a single dimension.
+
+Fourth, one might reasonably call the distance of means or degree of non-overlap among two distributions (or increasing trend over time thereof) as polarization.
+The intuition then is simply: the more distant group means or the smaller the common support, the higher the polarization *between* those two distributions.
+Again, this can be differentiated into a static and dynamic variant.
+It is this distributional notion that gained most prominence following the emergence and rapid growth of affective polarization literature, which at its core is concerned with (partisan) groups.
+
+In light of this analytical vagueness of polarization, it is apparent that the answer to a question as "is a society polarized" is depentend on what underlying notion of polarization is thought of.
+In an extreme scenario, two authors might arrive at opposing conclusions, each backed by evidence in their own right, but simply misunderstanding each other or disagreeing regarding what constitutes polarization and what not.
+The American debate helps illustrate this: Whereas some scholars observed increasing distance between group means of partisan subsamples, due to the mentioned partisan sorting, the full ideological distribution remained stable and clearly unimodal.
+
+Apart from the analytical distinction of polarization as a state vs a process, there is no apriori reason to restrict polarization to two poles.
+Though this might appear intuitive at first, there is no reason to not at least allow for the possibility of a multipolar polarization as opposed to a bimodal once.
+Furthermore, it is important to differentiate between the empirical and perceived polarization, since the actual distribution and people's perception of it can vastly differ.
+
+Following Iyengars seminal paper, the analytically refined concept of affective polarization has received extensive attention.
+It both advanced the field by removing some of the ambiguity of the umbrella term "political polarization" by focusing specifically on (in- vs out-)group differences relating not attitudes and positions as well as by emphasizing this new focus with normative worries about possible consequences for democratic governance,
+In the classical definition, the social group membership, and therefore partisanship as the partisan attachement or identity, plays a central role.
+Despite this conceptual foundation in social identity theory, recent discussions highlight the difficulties in empirically disentangling social identity from perceived ideology (and vice versa) in the US two party system.
+
+As Iyengar 2026 themselves put forth, the concept of partisanship is central to the concept of affective polarization.
+
+# The promincence of partisanship in polarization literature
+
+Even before that advent of affective polarization as an object (or concept) to study, partisanship has been important to polarization.
+Part of Fiorina and Abramowitz's discussions actually concerned whether in order to assess the (growing) polarization in an electorate it makes sense to focus exlusively on partisans, as they form a key important group (find quote).
+Still, the precise meaning of partisanship remains contested.
+The classical Michigan school, to which the partisanship survey item goes back, understood partisanship as a social identity, as people's subjective sense of attachement to a party.
+In this view, partisanship is mostly formed during socialization processes and once formed remains relatively stable.
+
+In contrast, the "running tally" account theorizes partisanship to be mostly a function of retrospective evaluations in light of one's preferences, and attachement is less a social identity but a consequence of evaluating parties' performances.
+
+An extreme view would go further an describe partisanship as merely a restatement of the vote, all of which are functions of latent party support attitudes.
+
+# Contribution and design
+
+so far, no systematic analyses of the role of partisanship for polarizations across time, space (within europe), and facets of polarization.
+Why relevant.
+
+Table with polarization facets, operationalization, and data source. 
+
+The results speak to 
+
 
 # References {.unnumbered}
 
