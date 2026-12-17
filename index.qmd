@@ -75,9 +75,28 @@ As many other scholars have already pointed out, the term polarization has been 
 
 This analytical vagueness has been fueling both discussion about the validity of statements like "this country is polarized", oftentimes resembling differences in conceptual understanding instead of empirical debates.
 
-In the most general (sociel scientific) sense, polarization refers to some sort of alignment or orientation/concentration along some dimensions.
 
-who is polarized? elites (MPs, government members, highly influential persons), media, partisans, voters, people?
+Tracing back the history of the word, it stems from ancient greek and latin, where *poles* referred to an axis around which something spins, like earth's poles. 
+In the earyl 19th century, french scholar coined the term polarization in the context of his discovery of polarized light.
+Polarized light, in opposition to unpolarized light, are electromagnetic waves that oscillate along a single dimension (and are thus aligned, or oriented on that dimension).
+Electromagnetism clearly also adapted the notion of poles, i.e. arrangement (again alignment/orientation) of electrical charge.
+
+Though dominating the word use today (merriam webster, dwds, bnc) and dictionary definitions (duden), polarization as a description of societal phenomena is in comparison a recent trend.
+Consequently, the sometimes normatively attached notion of polarization as conflict is an extension made by social scientists (I use this losely to describe all sorts of intellectuals theorizing about society and humans, in opposition to physicists).
+
+But even within the political sciences, the normative notion has not always been negatively.
+Not long ago, scholars called for more (ideological) polarization, as it was said to increase the visibility of different choices to the electorate, ultimately strengthening democracy.
+Even outside academia, for instance in Germany dring Angela Merkel's chancellorship, observers for a while critized the "technocratic expert style" of government, with too little passion, and the false impression of no alternative but only one best objetive technical solutions.
+ 
+
+
+
+In the most general (sociel scientific) sense, polarization refers to some sort of alignment or orientation/concentration along some dimensions.
+In the following descriptions, I focus only on distributional properties applicable to be called polarization (polarization of distributions).
+There are still other aspects, e.g. polarization of networks, polarization of language (or is that distributional as well?), which also validly are studied through a polarization lense, but are not the focus of this study.
+
+
+who is polarized? elites (MPs (howard rosenthal), government members, highly influential persons), media, partisans, voters, people?
 polarization as a state vs dynamic: does polarization refer to some configuration at one point in time, or to a trend over time?
 
 what is polarized? opinions/attitudes/ideology, perceptions, social behaviors, network interactions?
