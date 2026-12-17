@@ -87,6 +87,22 @@ Consequently, the sometimes normatively attached notion of polarization as confl
 But even within the political sciences, the normative notion has not always been negatively.
 Not long ago, scholars called for more (ideological) polarization, as it was said to increase the visibility of different choices to the electorate, ultimately strengthening democracy.
 Even outside academia, for instance in Germany dring Angela Merkel's chancellorship, observers for a while critized the "technocratic expert style" of government, with too little passion, and the false impression of no alternative but only one best objetive technical solutions.
+ 
+
+
+
+
+Tracing back the history of the word, it stems from ancient greek and latin, where *poles* referred to an axis around which something spins, like earth's poles. 
+In the earyl 19th century, french scholar coined the term polarization in the context of his discovery of polarized light.
+Polarized light, in opposition to unpolarized light, are electromagnetic waves that oscillate along a single dimension (and are thus aligned, or oriented on that dimension).
+Electromagnetism clearly also adapted the notion of poles, i.e. arrangement (again alignment/orientation) of electrical charge.
+
+Though dominating the word use today (merriam webster, dwds, bnc) and dictionary definitions (duden), polarization as a description of societal phenomena is in comparison a recent trend.
+Consequently, the sometimes normatively attached notion of polarization as conflict is an extension made by social scientists (I use this losely to describe all sorts of intellectuals theorizing about society and humans, in opposition to physicists).
+
+But even within the political sciences, the normative notion has not always been negatively.
+Not long ago, scholars called for more (ideological) polarization, as it was said to increase the visibility of different choices to the electorate, ultimately strengthening democracy.
+Even outside academia, for instance in Germany dring Angela Merkel's chancellorship, observers for a while critized the "technocratic expert style" of government, with too little passion, and the false impression of no alternative but only one best objetive technical solutions.
 
 
 
