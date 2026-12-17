@@ -85,6 +85,8 @@ what is polarized? opinions/attitudes/ideology, perceptions, social behaviors, n
 Focussing on polarization of attitudes first, several analytical properties of a distribution (leaving aside for now whether that distribution ought to represent voters, partisans, politiciancs etc.) can reasonably be called polarization, which I summarize in the next paragraph.
 I do not claim to provide a complete description.
 
+- figure of distributional concepts applicable to the term polarization
+
 The first two relate to the shape of a distribution.
 First, a distribution that is spread wider (e.g. formalized through a higher standard deviation) represents a more polarized distribution than one that is more tighly concentrated around the mean.
 The intuitive notion is that with increasing probability of observing extreme values, a distribution is more polarized.
@@ -137,16 +139,29 @@ An extreme view would go further an describe partisanship as merely a restatemen
 
 These different accounts are neither mutually exclusive nor necessarily fixed across (and within) populations.
 
+- short overview table of partisanship accounts (and prominent references for each)
 
-# Contribution and design
+- mention literature on partisanship and AP here, and their limitations / shortcomings (highlight gap)
+
+- table with expectations of each account
+
+# Contribution
 
 so far, no systematic analyses of the role of partisanship for polarizations across time, space (within europe), and facets of polarization.
 Why relevant.
 
-Table with polarization facets, operationalization, data source, county and temporal coverage 
-
 The study also contributes to the party-over-policy vs policy-over-party debate.
 While observational equivalence hardens the empirical disentanglement of the two mechanisms (Orr Lelkes etc), Europe's multi-party systems provides additional leverage, due to more variation in party attachements.
+While clearly not "solving" the underlying issue, namely the large overlap of substance and identity, it allows us to learn more nuances about the which accounts' theoretical predictions better fit the patterns in the data.
+Needless to say that this comes at a cost: first, the understanding and notion of partisanship differs between the US and European context, not least due to differing polities.
+
+This study also contributes to the polarization literature in Europe: by decomposing temporal trends of polarization, the results allow an assessment of how much change in polarization is due to increasing polarization *within* partisan subgroups (explicit, deniers, non-partisans) or changing group compositions, with constant within group change.
+
+Third, the study contributes to comparative measurement of polarization by providing an empirical assessment of the consequences of restricting samples to partisans, across countries and polarization facets.
+The undelying rationale is that if explicit partisans and deniers systematically differ both in terms of polarization and sizes across countries, comparisons across countries among partisans only may be misleading and referring to different populations of inference. 
+
+
+# Design
 
 I operationalize partisanship as a reported attachement to any party.
 The crucial contrast relates to people who, in that partisan item, explicitly deny such an attachement by selecting the response "no, I do not feel attached to any political party".
@@ -158,6 +173,26 @@ Since reporting or denying an attachement is not random, the contrast is not a c
 
 Nevertheless, (bracketing?).
 
+- Table with polarization facets, operationalization, data source, county and temporal coverage 
+
+honest limitation: reduction of partisanship to binary attachement (no or yes, and if yes then single choice)
+hence I speak of reported attachement, not identity, which goes deeper.
+also recent work has focused on more nuanced measures of multi-party-identities
+the results thus do not claim to measure identity let alone isolate its effect on polarization.
+Rather, the crucial focus is the within party contrast between reporting and denying an attachement.
+While far from capturing the complexity of human identity, it does taps into the aspect of emotional attachement.
+
+# Empirical analysis
+
+figure 1: within party gap across outcomes
+
+-> which accounts of partisanship best match the overall pattern? Or, if differing, for what outcomes does partisanship matter?
+
+figure 2: temporal decomposition
+
+-> time trends across facets: how much change is within, how much across group change?
+
+# Conclusion
 
 # References {.unnumbered}
 
