@@ -117,7 +117,7 @@ Though this might appear intuitive at first, there is no reason to not at least 
 Furthermore, it is important to differentiate between the empirical and perceived polarization, since the actual distribution and people's perception of it can vastly differ.
 
 Following Iyengars seminal paper, the analytically refined concept of affective polarization has received extensive attention.
-It both advanced the field by removing some of the ambiguity of the umbrella term "political polarization" by focusing specifically on (in- vs out-)group differences relating not attitudes and positions as well as by emphasizing this new focus with normative worries about possible consequences for democratic governance,
+It both advanced the field by removing some of the ambiguity of the umbrella term "political polarization" by focusing specifically on (in- vs out-)group differences relating not attitudes and positions as well as by emphasizing this new focus with normative worries about possible consequences for democratic governance.
 In the classical definition, the social group membership, and therefore partisanship as the partisan attachement or identity, plays a central role.
 Despite this conceptual foundation in social identity theory, recent discussions highlight the difficulties in empirically disentangling social identity from perceived ideology (and vice versa) in the US two party system.
 
@@ -135,14 +135,28 @@ In contrast, the "running tally" account theorizes partisanship to be mostly a f
 
 An extreme view would go further an describe partisanship as merely a restatement of the vote, all of which are functions of latent party support attitudes.
 
+These different accounts are neither mutually exclusive nor necessarily fixed across (and within) populations.
+
+
 # Contribution and design
 
 so far, no systematic analyses of the role of partisanship for polarizations across time, space (within europe), and facets of polarization.
 Why relevant.
 
-Table with polarization facets, operationalization, and data source. 
+Table with polarization facets, operationalization, data source, county and temporal coverage 
 
-The results speak to 
+The study also contributes to the party-over-policy vs policy-over-party debate.
+While observational equivalence hardens the empirical disentanglement of the two mechanisms (Orr Lelkes etc), Europe's multi-party systems provides additional leverage, due to more variation in party attachements.
+
+I operationalize partisanship as a reported attachement to any party.
+The crucial contrast relates to people who, in that partisan item, explicitly deny such an attachement by selecting the response "no, I do not feel attached to any political party".
+
+This way, I can estimate a (descriptive) contrast between people *supporting* the same party (operationalized via vote choice) and reporting to feel attached and those who deny such an attachement.
+Hence, party level unobserved characteristics can be controlled for.
+
+Since reporting or denying an attachement is not random, the contrast is not a causal identification of what would happen, all else differently, if a person feels attached vs not so.
+
+Nevertheless, (bracketing?).
 
 
 # References {.unnumbered}
