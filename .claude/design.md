@@ -250,6 +250,63 @@ result; the step that moves it is informative.
 - The **likelihood per outcome**, chosen by predictive checks.
 - The **predictions of the three readings** per facet (`tbl-predictions` in `index.qmd`). Refine them before fitting, especially for the two sorting outcomes.
 
+### PTV as a measure of vertical AP: justification and check
+
+Added 2026-12-17. EES is the backbone because its attachment item (choice of party or explicit
+denial) matches EU25. Its only party rating before 2024 is the PTV, so the case for using PTV
+as vertical attitudinal AP has to be made explicitly.
+
+**Justification.**
+
+- **Primary:** PTVs were designed as electoral utilities *prior to* strategic choice (van der Eijk,
+  Franklin and colleagues; van der Eijk et al. 2006). The vote is the step that turns these
+  preferences into one choice, so coalition, wasted-vote and viability considerations enter
+  mainly at the vote, not the PTV.
+- **Secondary:** EES follows a second-order, low-stakes election (Reif & Schmitt), so the vote
+  I condition on is also less strategic.
+- **Not the argument:** "EP elections, therefore no strategy" applies to the vote, not the
+  PTV. The item asks about voting for a party *ever*, not in the EP election.
+
+**What PTV still carries besides affect.**
+
+- **Eligibility:** regional parties cannot be voted for outside their region (SNP, Plaid
+  Cymru, CSU, Belgian parties across the language border). A 0 there means "cannot," not
+  "dislike." Drop or flag out-of-region ratings.
+- **"Ever" as a long-run filter:** a 0 bundles hostility with irrelevance. Many 0s; use an
+  ordinal likelihood with its own thresholds, not a Gaussian.
+- **Policy distance:** not a contaminant here; step 9 handles it explicitly.
+
+**Empirical check (before fitting outcome 5).**
+
+1. **Viability:** within respondents (respondent fixed effects), regress PTV on the rated
+   party's national vote share and government status, controlling for LR and EU distance to
+   the party. A near-zero size effect supports the claim; a clear one adds a viability term to
+   the PTV equation.
+2. **Convergence (EES 2024 only):** for parties on both list C (PTV) and list D (supporter
+   like/dislike), matched via `pf_match()`, check that PTV and supporter liking track each other
+   across parties within respondents.
+3. **Attachment beyond support (EES 2024):** model supporter liking on PTV for the same party
+   plus type × relation. An attachment gap at equal PTV means the gap is more than party
+   support (identity reading). If the gap disappears, horizontal attitudinal AP is largely
+   party support. This is a controlled direct effect, like distance in step 9.
+
+**Related decisions.**
+
+- Fix one vote anchor for the types (EP or national vote) and use the other as a check. EU25
+  uses the same anchor; its wave 1 is an EP vote *intention*.
+- EES mode shifts from interviewer-administered (2004–2014) to online panels (2019, 2024).
+  Admitting no attachment is easier without an interviewer, so mode can move the denier share
+  over time.
+- Scale harmonization: EES 2004 PTV is 1–10; EES 2014 codes 0–10 as 1–11.
+- Party PTV and party like/dislike are never asked of the same respondents (EES vs. CSES), so
+  the step-6 common scale rests on an assumed shared evaluative core. State this as an
+  assumption.
+
+**Proposed wording for the paper.** "PTVs were designed as utilities prior to strategic
+choice; in EP election studies, fielded after a low-stakes election, the remaining viability
+component should be small. I check this by showing that party size does not predict PTV
+within respondents, and I exclude ratings of parties respondents cannot vote for."
+
 ## RQ3 Where: across countries, parties and time (open)
 
 A comparative extension; its scope depends on the RQ2 results. Deliberately open until RQ2
